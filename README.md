@@ -3,13 +3,15 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.  
-Founding charter, version 1.3 | Updated 4 December 2026 | Prepared for Founder approval; Selective Openness approved as the licensing direction.
+Founding charter, version 1.4 | Updated 4 December 2026 | Prepared for Founder approval; Selective Openness approved as the licensing direction.
 
 **Open to international collaboration, industry participation, partnerships and sponsorship.**
 
 > The security of the post-quantum world must be built upon scientific openness, mathematical rigour, verifiable knowledge and responsible human judgment.
 
 **Learn from the past. Distinguish evidence from hype. Recognise and encourage human talent. Build the future responsibly.**
+
+**We do not seek followers. We seek contributors to knowledge.**
 
 [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) · [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) · [Founding announcement](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)
 
@@ -53,6 +55,26 @@ The past is our source of lessons, not the limit of our future. We recognise pre
 **Human talent is essential to scientific advancement.** Our research aims to help people understand difficult questions, recognise opportunities for original investigation and develop the capability to contribute. We welcome talent across generations, disciplines, countries and institutions, irrespective of academic seniority or public visibility. Contributions should be considered on the strength of their reasoning and evidence, with appropriate recognition for the people behind them. We seek to create opportunities for meaningful participation, without promising individual assessment, publication, employment or funding.
 
 Scientific openness is exercised through Selective Openness: share knowledge responsibly, protect sensitive information and respect intellectual property. We invite constructive challenges and new ideas while recognising the limits of human knowledge and the existence of unknown unknowns.
+
+### International scientific participation: from curiosity to contribution
+
+Our ambition is not to accumulate followers, institutional names or indicators of popularity. It is to create opportunities for people to advance knowledge and benefit intellectually from scientific exchange. Participation may begin with a single well-formulated question, a publicly shareable observation, a relevant source, a correction or a counterexample. No software development experience or pull request is necessary to participate in scientific dialogue.
+
+| Participation pathway | Potential contribution and intellectual value |
+| --- | --- |
+| Scientific contributors | Mathematical reasoning, research methods, evidence and interdisciplinary inquiry; opportunities to explore questions across disciplines |
+| Industry contributors | Publicly shareable practical challenges, existing approaches and limitations; opportunities to connect enterprise experience with scientific investigation |
+| Independent scientific challengers | Counter-evidence, alternative explanations, comparison with existing methods, negative results and replication attempts; opportunities to strengthen the reliability of knowledge |
+| Future scientific talent | Questions, literature investigations, educational explanations and carefully scoped research; opportunities to develop capability and demonstrate intellectual contribution |
+| Strategic partners and sponsors | Responsible support for research, education, experimentation and knowledge exchange under separately agreed terms, without influence over scientific conclusions |
+
+These are voluntary forms of participation, not appointments, credentials, affiliations or promises of individual benefits. Recognition should reflect the actual intellectual contribution, subject to appropriate review, attribution, consent and publication clearance. Neither academic rank, commercial status, visibility nor sponsorship determines scientific validity. We aim to recognise human talent across generations, disciplines, countries and institutions, without promising assessment, mentorship, publication, funding, employment, endorsement or an individual response.
+
+**A first question for our international scientific community:** What evidence would enable an organisation to establish that its cryptographic security decisions remain justified as standards, implementations, assumptions and threats change? Where do existing methods already address this question, and where might additional scientific research be useful?
+
+We welcome answers, counterarguments and questions in [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) and responses to [Chronicle 01](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) once public participation is authorised. Start with one contribution that is safe and authorised to share. Formal scientific submissions require complete APA 7 references and matching in-text citations. Original propositions should be identified as hypotheses or provisional research propositions; factual claims should be supported by traceable evidence. Contributions may show that our proposed research direction is unnecessary or needs revision. This is a valuable scientific outcome, not a failure of participation.
+
+**Think before you publish. If in doubt, do not disclose.** No proprietary methods, sensitive research, client information or security-critical details are required for participation. Our [Contributor Guidelines](CONTRIBUTING.md), [Licensing and Reuse Policy](LICENSING.md) and [Security Policy](SECURITY.md) apply. Prospective partnerships and sponsorship are handled separately through [CONTACT.md](CONTACT.md). We invite scientific exchange, not disclosure of intellectual property or acquisition of commercial endorsements.
 
 ## Origins of the initiative
 
@@ -213,6 +235,7 @@ Research publications and educational examples do not constitute security certif
 | Document | Purpose |
 | --- | --- |
 | [README.md](README.md) | Founding charter, scientific mission and navigation |
+| [CITATION.cff](CITATION.cff) | Academic citation metadata and preferred Chronicle citation |
 | [RESEARCH-AND-PUBLICATION-POLICY.md](RESEARCH-AND-PUBLICATION-POLICY.md) | Research integrity, evidence, publication and corrections |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community participation and transparent moderation |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Scientific contributions, vendors, sponsorship and submission requirements |
@@ -233,6 +256,7 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 - Chronicle 01, version 1.3, and its dedicated Discussion #2 are established. The README-to-Discussion #2 navigation was confirmed in the maintainer view; reciprocal navigation and public access remain to be verified.
 - The [scientific freedom, intellectual integrity and individual responsibility announcement (Discussion #3)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/3) has been established and pinned alongside Discussion #1, as shown in the 4 December maintainer view.
 - The initiative is open in principle to international collaboration, technology vendor participation and sponsorship. Initial contact arrangements are documented.
+- Academic citation metadata (`CITATION.cff`) has been committed; the Founder confirmed GitHub citation functionality in the private repository. Public accessibility and version-specific citation verification remain part of the release checks.
 
 ### Before public launch
 
