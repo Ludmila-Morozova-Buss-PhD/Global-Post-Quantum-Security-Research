@@ -5,7 +5,8 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founding policy proposal: 4 December 2026  
-Version: 1.0, revised founding proposal for Founder approval  
+Version: 1.1, revised founding proposal for Founder approval  
+Revision date: 4 December 2026 — public disclosure and individual responsibility clarified  
 Scope: scientific contributions, industry participation, sponsorship proposals, Chronicles, Discussions, Issues and changes to repository files.
 
 ## 1. Welcome
@@ -17,6 +18,22 @@ Our shared purpose is to advance human knowledge through scientific rigour, demo
 **We welcome sponsorship and partnership proposals from organisations and individuals who share our scientific and educational mission.** Financial and in-kind support can help extend the reach of independent research, education and international knowledge exchange. Participation and scientific recognition are not conditional on financial support.
 
 Read the [founding README](README.md), [Research and Publication Policy](RESEARCH-AND-PUBLICATION-POLICY.md), [Code of Conduct](CODE_OF_CONDUCT.md) and [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md) before submitting formal work. These documents distinguish scientific quality, community behaviour and legal permissions. Our research principles are informed by the European Code of Conduct for Research Integrity (ALLEA, 2023).
+
+### Important Notice — Public Disclosure and Individual Responsibility
+
+> **Think before you publish. If in doubt, do not disclose.**
+
+Global Post-Quantum Security Research strongly discourages public disclosure of highly sensitive, confidential, proprietary, unpublished, restricted or security-critical information, including sensitive scientific hypotheses, research ideas and technological discoveries. Material intended to remain confidential must not be submitted through public channels. The initiative is not a confidential research environment, a secure communications channel or a protected intellectual property deposit.
+
+Every participant, including researchers, maintainers, technology vendors, partners and sponsors, is responsible for determining whether material is appropriate for public disclosure and whether they have the rights and authority to publish it. This applies to comments, discussions, hypotheses, proposals, documents, code, attachments, links, pull requests and commit messages. Consider professional confidentiality, trade secrets, patent and publication plans, contractual obligations, personal data and applicable security or legal restrictions before submitting. If uncertain, withhold the sensitive details and seek appropriate advice or a verified, authorised non-public route. Do not disclose material prohibited by law or confidentiality obligations.
+
+The initiative does not undertake to pre-screen every submission for confidentiality, intellectual property, security or compliance with a contributor's obligations. To the extent permitted by applicable law, the initiative and its maintainers do not assume responsibility for the consequences of a contributor's voluntary, inadvertent, negligent or unauthorised public disclosure merely because it was submitted here. GitHub's platform terms separately address user responsibility and rights to submitted content (GitHub, 2026, Sections D.1, D.3 and D.5).
+
+Public content may be copied, downloaded, indexed or retained by others. Editing or deletion cannot guarantee complete removal from third-party copies, forks or historical records (GitHub, n.d.-b). If unintended disclosure occurs, use an appropriate non-public reporting route without repeating the sensitive information; revoke or rotate exposed credentials where applicable. Do not depend on receiving a maintainer response to mitigate exposure. Consult the [Security and Responsible Disclosure Policy](SECURITY.md) for reporting boundaries and current arrangements.
+
+Nothing in this notice excludes duties or liability that cannot lawfully be excluded or prevents legitimate requests to remove unlawfully disclosed information. Non-sensitive scientific hypotheses and constructive criticism remain welcome. The confidentiality rule does not justify suppressing legitimate scientific disagreement.
+
+**Scientific openness requires individual responsibility, professional judgment and intellectual maturity.**
 
 ## 2. Choose the appropriate place to contribute
 
@@ -153,7 +170,7 @@ Preserve original third-party filenames or required technical identifiers when r
 
 For routine Founder-managed archival and documentation work, the established practice is one file, one commit directly to `main`. This does not authorise external contributors to write directly to `main`. External changes, when enabled and legally cleared, should use the normal GitHub pull request process and human review. Keep changes narrowly scoped; if inseparable files must change together for correctness, explain that dependency in the proposal before approval. Use descriptive commit summaries, for example `docs: clarify evidence classification` or `research: document replication conditions`.
 
-GitHub recognises `CONTRIBUTING.md` as a contribution guide and surfaces it to contributors (GitHub, n.d.-b).
+GitHub recognises `CONTRIBUTING.md` as a contribution guide and surfaces it to contributors (GitHub, n.d.-c).
 
 ## 9. Review, corrections and recognition
 
@@ -178,6 +195,7 @@ AI assistance may support scientific inquiry, but the human contributor is respo
 - [ ] I have identified relevant versions, assumptions and reproducibility conditions.
 - [ ] I have disclosed material AI assistance, relevant affiliations, sponsorship, supplied resources and interests where applicable.
 - [ ] I have respected attribution, confidentiality, privacy and applicable rights.
+- [ ] I have checked that all content, attachments and links are suitable for public disclosure, and understand that deletion may not remove copies retained elsewhere.
 - [ ] Any proposed file changes follow the naming convention and applicable submission terms.
 
 This checklist is a practical aid, not a contract or a guarantee of response, review or acceptance. The confidential reporting channel and licensing arrangements remain outstanding launch requirements. Sponsorship contact, payment and contractual arrangements must be established before accepting funds. Do not use a public comment as a substitute for a confidential report. The Founder and responsible human maintainers retain publication responsibility; scientific conclusions remain open to evidence-based challenge.
@@ -188,4 +206,9 @@ ALLEA. (2023). *The European code of conduct for research integrity* (Rev. ed.).
 
 GitHub. (n.d.-a). *Managing categories for discussions*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/discussions/managing-discussions-for-your-community/managing-categories-for-discussions
 
-GitHub. (n.d.-b). *Setting guidelines for repository contributors*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors
+GitHub. (n.d.-b). *Removing sensitive data from a repository*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+
+GitHub. (n.d.-c). *Setting guidelines for repository contributors*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors
+
+GitHub. (2026, April 27). *GitHub Terms of Service*. GitHub Docs. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
