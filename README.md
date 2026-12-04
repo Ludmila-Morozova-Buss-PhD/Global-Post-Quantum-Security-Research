@@ -3,9 +3,13 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.  
-Founding charter, version 1.2 | Updated 4 December 2026 | Prepared for Founder approval.
+Founding charter, version 1.3 | Updated 4 December 2026 | Prepared for Founder approval; Selective Openness approved as the licensing direction.
 
 **Open to international collaboration, industry participation, partnerships and sponsorship.**
+
+> The security of the post-quantum world must be built upon scientific openness, mathematical rigour, verifiable knowledge and responsible human judgment.
+
+**Learn from the past. Distinguish evidence from hype. Recognise and encourage human talent. Build the future responsibly.**
 
 [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) · [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) · [Founding announcement](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)
 
@@ -39,6 +43,16 @@ Global Post-Quantum Security Research is an independent international research i
 Our purpose is to examine scientific knowledge critically, make complex research accessible without sacrificing mathematical precision, support original contributions, encourage human talent and develop practical approaches to responsible decision-making.
 
 We welcome mathematicians, physicists, cryptographers, engineers, cybersecurity professionals, legal scholars, educators, researchers, students, institutional leaders, technology vendors, industry practitioners, foundations, prospective sponsors and everyone seeking to understand the post-quantum world.
+
+### From knowledge to contribution
+
+The past is our source of lessons, not the limit of our future. We recognise previous scientific achievements and preserve the evidence necessary to learn from them. Historical success, however, is not in itself evidence of present security or future applicability. Our responsibility is to examine what remains valid, what has changed and what still needs to be understood.
+
+**Hype is not truth. Visibility is not validation.** Neither the reputation of an institution nor the prominence of a technology provider can substitute for evidence. We distinguish theoretical advances from practical capability, hypotheses from demonstrated findings, and migration announcements from verified implementation. Urgency must not displace rigour.
+
+**Human talent is essential to scientific advancement.** Our research aims to help people understand difficult questions, recognise opportunities for original investigation and develop the capability to contribute. We welcome talent across generations, disciplines, countries and institutions, irrespective of academic seniority or public visibility. Contributions should be considered on the strength of their reasoning and evidence, with appropriate recognition for the people behind them. We seek to create opportunities for meaningful participation, without promising individual assessment, publication, employment or funding.
+
+Scientific openness is exercised through Selective Openness: share knowledge responsibly, protect sensitive information and respect intellectual property. We invite constructive challenges and new ideas while recognising the limits of human knowledge and the existence of unknown unknowns.
 
 ## Origins of the initiative
 
@@ -190,7 +204,7 @@ This initiative is institution-neutral. References to governmental agencies, uni
 
 Public access is intended for this repository. Only material cleared for publication should be placed here, including in commit history and discussions. Separate private research archives, confidential methods and unpublished third-party material are outside its publication scope.
 
-Public visibility and open-source licensing are distinct. Our [Licensing and Reuse Policy](LICENSING.md) proposes publication-specific permissions: rights reserved by default for original publications, selective licensing of educational resources and software, and respect for contributor and third-party rights. No project-wide licence or contribution agreement has been adopted by this README, and no new licence is granted by the policy proposal. Existing rights, statutory exceptions and platform terms remain applicable. See the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md). Do not submit confidential material or material you are not authorised to share.
+Public visibility and open-source licensing are distinct. On 4 December 2026, the Founder approved **Selective Openness · Rights Reserved by Default · Publication-Specific Licensing** as the founding licensing direction, recorded in the [Licensing and Reuse Policy](LICENSING.md). Applicable rights remain reserved by their respective rights holders unless expressly stated otherwise, subject to statutory exceptions, existing licences and applicable platform terms. Approved individual publications, educational resources, software and datasets may receive specific licences following rights clearance. No repository-wide open-source or Creative Commons licence or external contribution agreement has been adopted; this README grants no additional licence. Community participation does not automatically transfer intellectual property ownership. Qualified legal review, artifact-specific clearance and public-release authorisation remain outstanding. See the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md). Do not submit confidential material or material you are not authorised to share.
 
 Research publications and educational examples do not constitute security certification, production deployment instructions, or individual legal or regulatory advice. No claim is made that this initiative, its repository or any algorithm is unconditionally secure.
 
@@ -203,7 +217,7 @@ Research publications and educational examples do not constitute security certif
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community participation and transparent moderation |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Scientific contributions, vendors, sponsorship and submission requirements |
 | [INTELLECTUAL-PROPERTY-POLICY.md](INTELLECTUAL-PROPERTY-POLICY.md) | Legal and intellectual property foundations |
-| [LICENSING.md](LICENSING.md) | Proposed selective licensing and reuse arrangements |
+| [LICENSING.md](LICENSING.md) | Selective Openness: approved licensing direction and reuse safeguards |
 | [SECURITY.md](SECURITY.md) | Security and responsible disclosure |
 | [CONTACT.md](CONTACT.md) | Professional enquiries, partnerships and reporting routes |
 | [CHRONICLES/](CHRONICLES/) | Permanent, versioned scientific publications |
@@ -215,14 +229,14 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 ### Founding checkpoint: 4 December 2026
 
 - The independent repository, founding announcement ([Discussion #1](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)), Chronicles and Scientific Dialogue categories are established.
-- Eight foundational documents are in place, including the founding charter. The policies retain their stated proposal and approval status.
-- Chronicle 01, version 1.3, and its dedicated Discussion #2 are established; reciprocal links require functional verification.
+- Eight foundational documents are in place, including the founding charter. Selective Openness was approved on 4 December 2026; other policy approvals and legal clearance retain their individually stated status.
+- Chronicle 01, version 1.3, and its dedicated Discussion #2 are established. The README-to-Discussion #2 navigation was confirmed in the maintainer view; reciprocal navigation and public access remain to be verified.
 - The [scientific freedom, intellectual integrity and individual responsibility announcement (Discussion #3)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/3) has been established and pinned alongside Discussion #1, as shown in the 4 December maintainer view.
 - The initiative is open in principle to international collaboration, technology vendor participation and sponsorship. Initial contact arrangements are documented.
 
 ### Before public launch
 
-- Confirm approval of the publication, policies and rights arrangements; obtain qualified legal review where required.
+- Confirm approval of the publication, remaining policies and artifact-specific rights arrangements; obtain qualified legal review. The founding licensing direction is already approved.
 - Reconcile the complete repository and Git history, Discussions and attachments for consistency, disclosure risk, rights clearance and accurate references. Verify navigation links and community permissions.
 - Confirm LinkedIn messaging accessibility and establish a verified confidential route for sensitive community and privacy concerns, together with a verified interim security reporting route before launch. Private vulnerability reporting is to be enabled and verified at public launch; do not publish sensitive reports or send them through unverified channels.
 - Confirm that both pinned founding announcements and the public disclosure warning remain visible to the intended community after public release.
