@@ -5,7 +5,8 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founding policy proposal: 4 December 2026  
-Version: 1.0, proposed for Founder approval  
+Version: 1.1, revised founding proposal for Founder approval  
+Revision date: 4 December 2026 — public disclosure and individual responsibility clarified  
 Scope: this initiative's repository, research artifacts, publications and associated community activities.
 
 ## 1. Purpose
@@ -15,6 +16,24 @@ We welcome responsible security research, scientific criticism and good-faith re
 Scientific openness does not require the uncontrolled disclosure of sensitive information. Equally, a challenge to a scientific claim is not, merely by being critical, a security incident or misconduct. This policy complements the [Research and Publication Policy](RESEARCH-AND-PUBLICATION-POLICY.md), [Contributor Guidelines](CONTRIBUTING.md), [Code of Conduct](CODE_OF_CONDUCT.md) and [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md).
 
 GitHub provides mechanisms for coordinated vulnerability disclosure and private reporting (GitHub, n.d.-b, n.d.-c). Our proposed procedures adapt these mechanisms to an independent scientific and educational initiative, not a commercial security support service.
+
+### Important Notice — Public Disclosure and Individual Responsibility
+
+> **Think before you publish. If in doubt, do not disclose.**
+
+Global Post-Quantum Security Research strongly discourages the public disclosure of highly sensitive, confidential, proprietary, unpublished, restricted or security-critical information, including sensitive scientific hypotheses, research ideas and technological discoveries. Material intended to remain confidential must not be submitted through public channels. This initiative is not a confidential research environment, a secure communications channel or an intellectual property deposit.
+
+Contributors must independently determine whether their submissions are appropriate for public disclosure and whether they possess the necessary authority and permissions to publish them. This responsibility applies equally to researchers, community members, maintainers, technology vendors, partners and sponsors, and extends to comments, discussions, hypotheses, research proposals, documents, software, attachments, pull requests, commit messages and linked material.
+
+Before posting, consider professional confidentiality, trade secrets, patent and publication plans, contractual obligations, personal data, classification and export-control restrictions, and security-sensitive information. Do not publish material prohibited by law or by applicable confidentiality obligations. If there is uncertainty, withhold the sensitive details and seek appropriate advice or a verified, authorised non-public route. A private GitHub repository, direct message or private vulnerability report is not automatically suitable for all classes of sensitive information.
+
+The initiative does not undertake to pre-screen every submission for confidentiality, intellectual property protection, security implications or compliance with a contributor's professional and contractual obligations. To the extent permitted by applicable law, the initiative and its maintainers do not assume responsibility for the consequences of a contributor's voluntary, inadvertent, negligent or unauthorised public disclosure merely because it was submitted to this repository. GitHub's own terms separately assign responsibility for user-generated content and the rights needed to publish it (GitHub, 2026, Sections D.1, D.3 and D.5).
+
+Publicly disclosed information may be copied, downloaded, indexed, archived or retained by third parties. Subsequent editing or deletion cannot guarantee complete removal; copies in Git history, clones and forks may persist (GitHub, n.d.-e). A contributor who discovers an unintended disclosure should promptly use an appropriate non-public reporting route, without repeating the sensitive material. Where appropriate, revoke or rotate exposed credentials immediately. Do not rely on a maintainer response as the sole means of mitigating an exposure.
+
+Nothing in this policy excludes duties or liability that cannot lawfully be excluded, including any applicable privacy, security, moderation or data protection obligations, or prevents legitimate requests for removal of unlawfully disclosed information. The initiative may take proportionate action in accordance with its Code of Conduct and applicable law. Scientific disagreement and non-sensitive hypotheses remain welcome; confidentiality safeguards do not justify suppressing legitimate scientific criticism.
+
+**Scientific openness requires individual responsibility, professional judgment and intellectual maturity.**
 
 ## 2. Scope and research status
 
@@ -51,7 +70,7 @@ GitHub permits owners and administrators of public repositories to enable privat
 
 If the reporting option is absent, do not post the vulnerability details publicly. Request a preferred security contact using a non-sensitive message, if an appropriate contact route is available. If no suitable project route is available, consider an appropriate independent vulnerability disclosure coordinator for assistance. Do not send sensitive material to an unverified recipient.
 
-The initiative must establish a separate confidential reporting contact for sensitive community and privacy concerns before public launch. GitHub's private vulnerability reporting is intended for vulnerabilities; it is not a general confidential complaints mailbox. GitHub also provides mechanisms for reporting abuse or spam to the platform (GitHub, n.d.-e).
+The initiative must establish a separate confidential reporting contact for sensitive community and privacy concerns before public launch. GitHub's private vulnerability reporting is intended for vulnerabilities; it is not a general confidential complaints mailbox. GitHub also provides mechanisms for reporting abuse or spam to the platform (GitHub, n.d.-f).
 
 Do not include credentials, personal information, unpublished third-party research or sensitive technical details in public Issues, Discussions, pull requests, commit messages or attachments.
 
@@ -122,4 +141,9 @@ GitHub. (n.d.-c). *Configuring private vulnerability reporting for a repository*
 
 GitHub. (n.d.-d). *Privately reporting a security vulnerability*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately
 
-GitHub. (n.d.-e). *Reporting abuse or spam*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam
+GitHub. (n.d.-e). *Removing sensitive data from a repository*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+
+GitHub. (n.d.-f). *Reporting abuse or spam*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam
+
+GitHub. (2026, April 27). *GitHub Terms of Service*. GitHub Docs. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
