@@ -5,12 +5,13 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Prepared:** 4 December 2026  
-**Version:** 1.1, proposed for Founder approval and public release  
+**Version:** 1.2, proposed for Founder approval and public release  
 **Author for approval:** Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher, Founder, Global Post-Quantum Security Research  
 **Evidence cutoff:** 4 December 2026 (Europe/Paris); selected public primary sources.  
 **Article type:** Scientific perspective and research hypothesis  
 **Review status:** AI-assisted draft; independent human scientific review and experimental validation not completed.  
-**Discussion:** [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles). A dedicated discussion link will be recorded after its creation.
+**Discussion:** [Chronicle 01 | Scientific dialogue (Discussion #2)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2)  
+**Revision note (4 December 2026):** Version 1.2 adds the dedicated discussion link. Scientific content, references, evidence cutoff and review status remain unchanged.
 
 ## 1. Origins: the NSA advisory of 2 December 2026
 
