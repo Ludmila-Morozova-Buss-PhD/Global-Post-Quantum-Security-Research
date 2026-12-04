@@ -5,8 +5,9 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Founding policy proposal:** 4 December 2026  
-**Version:** 1.1 (revised proposal for Founder approval and qualified legal review)  
-**Revision date:** 4 December 2026 — public disclosure and individual responsibility clarified  
+**Version:** 1.2  
+**Status:** Selective Openness approved as the founding licensing posture on 4 December 2026; this policy revision remains subject to Founder approval and qualified legal review.  
+**Revision date:** 4 December 2026 (Europe/Paris) — reconciled with the approved Selective Openness decision; public disclosure safeguards retained  
 **Scope:** Research publications, Chronicles, discussions, documentation, software, data and contributions associated with this initiative.
 
 ## 1. Purpose
@@ -49,22 +50,28 @@ French law recognises authors' moral rights and imposes requirements concerning 
 
 For AI-assisted work, identify the human responsibility and material assistance as required by the [Research and Publication Policy](RESEARCH-AND-PUBLICATION-POLICY.md). Check provider terms, third-party rights, provenance and human creative involvement before asserting copyright or granting a licence. Neither use of an AI tool nor generation of a document establishes exclusive ownership of all its contents.
 
-## 4. Licensing architecture to be decided
+## 4. Selective Openness and publication-specific licensing
 
-A single blanket licence may not be suitable for the different materials this initiative expects to publish. The following alternatives are candidates for review, not permissions granted today.
+On 4 December 2026 (Europe/Paris), the Founder approved **Selective Openness · Rights Reserved by Default · Publication-Specific Licensing**, recorded in the [Licensing and Reuse Policy](LICENSING.md), version 1.1. Public access to approved scientific knowledge, lawful citation, constructive dialogue, education and international collaboration are encouraged. Unless expressly stated otherwise, applicable intellectual property rights remain reserved by their respective rights holders, subject to applicable law, statutory exceptions, existing licences and applicable GitHub terms.
 
-| Material | Candidate arrangement | Matters to resolve |
+The following table distinguishes the approved default posture from possible future permissions. None of the candidate licences is granted by this policy.
+
+| Material | Approved default | Possible separately approved arrangement or matters to resolve |
 |---|---|---|
-| Original Chronicles and educational publications | Creative Commons Attribution 4.0 International (CC BY 4.0), or a clearly defined rights-reserved publication arrangement | Attribution, translations, adaptations, commercial reuse and rights clearance |
-| Original executable research code | Apache License 2.0 or another appropriate software licence | Copyright, patent grants, dependencies, redistribution notices and contribution terms |
-| Original research data and metadata | Dataset-specific terms, including possible open data licensing | Database rights, privacy, provenance and redistribution eligibility |
-| Third-party standards, specifications, code and figures | Existing applicable terms or separately obtained permission | Preserve notices, identify versions and respect reproduction restrictions |
-| Community comments and proposals | Applicable platform terms; separately agreed terms for incorporation where needed | Authorship, permission to adapt and publish, and recognition |
+| Original Chronicles and research publications | Rights reserved by the applicable rights holders | Creative Commons Attribution 4.0 International (CC BY 4.0) or specific reuse permission; attribution, translations, adaptations and commercial reuse |
+| Educational publications | Rights reserved unless expressly licensed | CC BY 4.0 or another appropriate content licence |
+| Governance and policy documents | Rights reserved by the applicable rights holders | Specific reuse permission or separately approved content licence |
+| Original executable research code and demonstrators | No additional software licence granted by default | Apache License 2.0 or another appropriate software licence; copyright, patent grants, dependencies, redistribution notices and contribution terms |
+| Original research data and metadata | Applicable rights retained; no blanket reuse permission | Dataset-specific terms, including possible open data licensing; database rights, privacy, provenance and redistribution eligibility |
+| Third-party standards, specifications, code and figures | Existing applicable terms, permissions and statutory exceptions | Separate permission where required; preserve notices, identify versions and respect reproduction restrictions |
+| Community comments and proposals | Applicable law and platform terms; no automatic assignment to the initiative | Separately agreed permission or applicable licence for incorporation where needed; authorship, adaptation, publication and recognition |
 | Confidential or proprietary methods | Excluded from the public repository | Access restrictions and separate confidentiality arrangements |
 
 Creative Commons distinguishes licensing of creative works from software licensing; CC BY 4.0 allows adaptations and commercial reuse subject to its conditions. Apache 2.0 includes copyright and defined patent permissions and redistribution obligations (Apache Software Foundation, 2004; Creative Commons, n.d.-a, n.d.-b).
 
-Before selecting a licence, consider whether the intended permissions match the initiative's goals. If different licences are adopted, state their exact scope, exclusions and precedence in a clear rights notice. Use per-file or per-directory identifiers where appropriate, preserve upstream notices, and avoid an ambiguous root licence that appears to apply to every artifact or community submission. Assess GitHub's contribution defaults before introducing any licence notice. A rights-reserved arrangement must not be presented as open-source licensing.
+Before selecting a licence for an individual artifact, consider whether the intended permissions match the initiative's goals. If different licences are adopted, state their exact scope, exclusions and precedence in a clear rights notice. Use per-file or per-directory identifiers where appropriate, preserve upstream notices, and avoid an ambiguous root licence that appears to apply to every artifact or community submission. Assess GitHub's contribution defaults before introducing any licence notice. A rights-reserved arrangement must not be presented as open-source licensing.
+
+No repository-wide LICENSE file or blanket open-source or Creative Commons licence has been adopted. The Licensing and Reuse Policy is the central statement of the default rights position, not a substitute for any required licence text. Lawful citation and discussion remain welcome; this policy does not create copyright in unprotected facts, ideas, mathematical principles or public-domain material. Specific permissions may evolve with the Emergent Strategy, subject to rights-holder authority, applicable law and previously granted rights.
 
 ## 5. Community contributions and intellectual recognition
 
@@ -109,7 +116,7 @@ The Founder, with appropriate qualified advice, should approve the publication s
 
 - Complete Git history, discussions, attachments, files, release assets and any workflow logs contain only material cleared for public access.
 - Applicable platform agreements and AI-related settings are understood.
-- An explicit licensing or rights-reserved approach has been chosen for each intended artifact class, with contributor terms aligned to it.
+- The approved Selective Openness default is applied consistently; artifact-specific rights and any separate grants are cleared, with contributor terms aligned to the Licensing and Reuse Policy.
 - Third-party materials and attribution requirements have been checked.
 - The confidential reporting route, privacy arrangements and community moderation process are operational.
 - Public Chronicles and Scientific Dialogue are readable and commentable by the intended community under GitHub's access and moderation rules.
@@ -119,7 +126,7 @@ The [founding README](README.md) and [Research and Publication Policy](RESEARCH-
 
 ## 10. Decision status
 
-This proposal does not authorize public launch, transfer rights, establish a licence or approve a contribution contract. Record the eventual decisions separately or through a dated, approved revision of the applicable policy. Review legal and platform changes before major releases.
+The Founder approved the Selective Openness licensing posture on 4 December 2026, as recorded in LICENSING.md version 1.1. This revision reconciles the Intellectual Property Policy with that decision; it does not imply approval of the remaining policy provisions or qualified legal clearance. It does not authorise public launch, transfer rights, establish a new licence or approve a contribution contract. Artifact-specific rights clearance, confidential reporting and privacy arrangements, qualified legal review and a separate formal public-release decision remain outstanding. Record subsequent decisions through dated, approved revisions of the applicable policy or an appropriate clearance record. Review legal and platform changes before major releases.
 
 ## References (APA 7)
 
@@ -138,4 +145,5 @@ GitHub. (n.d.-a). *Removing sensitive data from a repository*. GitHub Docs. Retr
 GitHub. (n.d.-b). *Setting repository visibility*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
 
 Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation), 2016 O.J. (L 119) 1. https://eur-lex.europa.eu/eli/reg/2016/679/oj
+
 
