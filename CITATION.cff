@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  When citing the scientific research in this repository, please cite the
+  relevant Chronicle and its exact version. The preferred citation below
+  identifies Chronicle 01, prepared 4 December 2026. Independent human
+  scientific review and experimental validation remain outstanding;
+  public release is subject to approval. Citation does not imply scientific validation,
+  institutional endorsement, or permission to reuse protected material.
+  See LICENSING.md for the initiative's Selective Openness policy.
+title: Global Post-Quantum Security Research
+authors:
+  - family-names: Morozova-Buss
+    given-names: Ludmila
+url: https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research
+abstract: >-
+  An independent, institution-neutral research initiative dedicated to
+  scientific inquiry, mathematical rigour, evidence traceability,
+  education, responsible post-quantum migration and interdisciplinary
+  knowledge exchange. The initiative welcomes scientific dialogue and
+  develops its research through an emergent strategy.
+keywords:
+  - post-quantum security
+  - post-quantum cryptography
+  - continuous cryptographic assurance
+  - scientific reproducibility
+  - evidence traceability
+  - cryptographic migration
+  - knowledge advancement
+preferred-citation:
+  type: report
+  authors:
+    - family-names: Morozova-Buss
+      given-names: Ludmila
+  title: 'When cryptographic knowledge changes: The challenge of continuous assurance'
+  year: 2026
+  version: '1.3'
+  institution:
+    name: Global Post-Quantum Security Research
+  url: https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/blob/main/CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md
