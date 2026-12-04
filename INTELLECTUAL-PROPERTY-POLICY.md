@@ -5,7 +5,8 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Founding policy proposal:** 4 December 2026  
-**Version:** 1.0 (proposed for Founder approval and qualified legal review)  
+**Version:** 1.1 (revised proposal for Founder approval and qualified legal review)  
+**Revision date:** 4 December 2026 — public disclosure and individual responsibility clarified  
 **Scope:** Research publications, Chronicles, discussions, documentation, software, data and contributions associated with this initiative.
 
 ## 1. Purpose
@@ -22,7 +23,23 @@ Only publication-cleared material belongs in this repository, including its init
 
 For each intended release, establish the origin, version, authorship, rights holder where known, applicable licence or other lawful basis, and any restrictions or notices. Permission to read a source is not necessarily permission to redistribute it. Attribution alone does not establish a right to reproduce material.
 
-Public visibility is distinct from a general permission to reuse material outside GitHub. Under GitHub's terms, public repositories are accessible for viewing and forking through the service. Additional permissions may be granted by an applicable licence (GitHub, 2026, secs. D.3–D.6). Do not promise that publication can be fully reversed: public forks and independently retained copies may persist after a visibility change (GitHub, n.d.).
+Public visibility is distinct from a general permission to reuse material outside GitHub. Under GitHub's terms, public repositories are accessible for viewing and forking through the service. Additional permissions may be granted by an applicable licence (GitHub, 2026, secs. D.3–D.6). Do not promise that publication can be fully reversed: public forks and independently retained copies may persist after a visibility change (GitHub, n.d.-b).
+
+### Important Notice — Public Disclosure and Individual Responsibility
+
+> **Think before you publish. If in doubt, do not disclose.**
+
+Global Post-Quantum Security Research strongly discourages public disclosure of highly sensitive, confidential, proprietary, unpublished, restricted or security-critical information, including sensitive scientific hypotheses, research ideas and technological discoveries. Material intended to remain confidential must not be submitted through public channels. The initiative is not a confidential research environment, a secure communications channel or a protected intellectual property deposit.
+
+Every participant, including researchers, maintainers, technology vendors, partners and sponsors, is responsible for determining whether material is appropriate for public disclosure and whether they possess the necessary rights, authority and permissions to publish it. This applies to comments, discussions, hypotheses, proposals, documents, code, datasets, attachments, links, pull requests and commit messages. Consider confidentiality agreements, employment obligations, trade secrets, potential patent applications, unpublished research, third-party rights, personal data and applicable legal and security restrictions before submission. Withhold sensitive material if rights or publication clearance are uncertain. A public post does not establish a confidentiality agreement, a patent filing, a transfer of ownership or a protected deposit of research.
+
+The initiative does not undertake to pre-screen every submission for confidentiality, intellectual property, security or compliance with a contributor's obligations. To the extent permitted by applicable law, the initiative and its maintainers do not assume responsibility for the consequences of a contributor's voluntary, inadvertent, negligent or unauthorised public disclosure merely because it was submitted here. GitHub's platform terms separately address users' responsibility for submitted content and the permissions associated with its publication (GitHub, 2026, secs. D.1, D.3–D.5).
+
+Public content may be copied, downloaded, indexed, archived or retained by others. Editing, deletion or a subsequent change of repository visibility cannot guarantee complete removal from forks, clones or other retained copies (GitHub, n.d.-a, n.d.-b). Public disclosure may also have consequences for trade secret protection, contractual confidentiality or patent eligibility; seek qualified advice before disclosing potentially protectable work.
+
+Nothing in this notice excludes duties or liability that cannot lawfully be excluded, authorises misuse of another person's intellectual property, or prevents legitimate requests to remove unlawfully disclosed information. Where sensitive material is inadvertently disclosed, use a verified, appropriate non-public reporting route without repeating the sensitive information publicly. Consult the [Security and Responsible Disclosure Policy](SECURITY.md) and [Contributor Guidelines](CONTRIBUTING.md). Do not rely on an individual maintainer response to mitigate exposure. Non-sensitive scientific hypotheses and constructive criticism remain welcome.
+
+**Scientific openness requires individual responsibility, professional judgment and intellectual maturity.**
 
 ## 3. Rights and authorship
 
@@ -116,6 +133,9 @@ Creative Commons. (n.d.-b). *Frequently asked questions*. Retrieved December 4, 
 
 GitHub. (2026, April 27). *GitHub Terms of Service*. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
 
-GitHub. (n.d.). *Setting repository visibility*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
+GitHub. (n.d.-a). *Removing sensitive data from a repository*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
+
+GitHub. (n.d.-b). *Setting repository visibility*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
 
 Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation), 2016 O.J. (L 119) 1. https://eur-lex.europa.eu/eli/reg/2016/679/oj
+
