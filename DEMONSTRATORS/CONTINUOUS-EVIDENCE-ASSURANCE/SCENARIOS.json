@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "nodes": {
+    "implementation": [
+      "toolchain",
+      "standard",
+      "test-suite"
+    ],
+    "toolchain": [
+      "runtime"
+    ],
+    "runtime": [],
+    "standard": [],
+    "test-suite": [],
+    "trust-service": [
+      "trust-policy"
+    ],
+    "trust-policy": [],
+    "documentation": [],
+    "hardware": [],
+    "monitoring": []
+  },
+  "claims": {
+    "C-01": {
+      "description": "Historical functional-test evidence for fictional KEM implementation",
+      "roots": [
+        "implementation"
+      ],
+      "flat_scope": [
+        "implementation",
+        "toolchain",
+        "runtime",
+        "standard",
+        "test-suite"
+      ],
+      "evidence": {
+        "id": "E-01",
+        "version": "1",
+        "provenance": "synthetic-complete"
+      }
+    },
+    "C-02": {
+      "description": "Historical trust-service configuration observation",
+      "roots": [
+        "trust-service"
+      ],
+      "flat_scope": [
+        "trust-service",
+        "trust-policy"
+      ],
+      "evidence": {
+        "id": "E-02",
+        "version": "1",
+        "provenance": "synthetic-complete"
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "S01",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "implementation",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "runtime",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "documentation",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "standard",
+          "kind": "nonmaterial"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "standard",
+          "kind": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "claim": "C-01",
+      "changes": [],
+      "provenance": "unknown"
+    },
+    {
+      "id": "S07",
+      "claim": "C-02",
+      "changes": [
+        {
+          "node": "trust-policy",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "claim": "C-02",
+      "changes": [
+        {
+          "node": "implementation",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "claim": "C-01",
+      "changes": []
+    },
+    {
+      "id": "S10",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "test-suite",
+          "kind": "material"
+        },
+        {
+          "node": "documentation",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "toolchain",
+          "kind": "unknown"
+        },
+        {
+          "node": "implementation",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "claim": "C-02",
+      "changes": [
+        {
+          "node": "unregistered-component",
+          "kind": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "monitoring",
+          "kind": "material"
+        }
+      ],
+      "scope_complete": false
+    },
+    {
+      "id": "S14",
+      "claim": "C-02",
+      "changes": [
+        {
+          "node": "documentation",
+          "kind": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "hardware",
+          "kind": "material"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "standard",
+          "kind": "nonmaterial"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "claim": "C-01",
+      "changes": [
+        {
+          "node": "implementation",
+          "kind": "material"
+        }
+      ],
+      "provenance": "unknown"
+    },
+    {
+      "id": "S18",
+      "claim": "C-02",
+      "changes": [
+        {
+          "node": "trust-policy",
+          "kind": "nonmaterial"
+        }
+      ]
+    }
+  ]
+}

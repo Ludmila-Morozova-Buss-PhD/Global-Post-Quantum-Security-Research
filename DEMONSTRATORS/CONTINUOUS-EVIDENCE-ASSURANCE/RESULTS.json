@@ -1,0 +1,748 @@
+{
+  "cases": [
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "REVIEW"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "REVIEW"
+        }
+      },
+      "expected": "REVIEW",
+      "group": "nominal",
+      "id": "S01",
+      "reference_reason": "Direct implementation revision."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: runtime"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: runtime"
+          ],
+          "state": "REVIEW"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: runtime"
+          ],
+          "state": "REVIEW"
+        }
+      },
+      "expected": "REVIEW",
+      "group": "nominal",
+      "id": "S02",
+      "reference_reason": "Transitive toolchain prerequisite revision."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: documentation"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "NO_TRIGGER",
+      "group": "nominal",
+      "id": "S03",
+      "reference_reason": "Unrelated documentation component."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "NO_TRIGGER",
+      "group": "nominal",
+      "id": "S04",
+      "reference_reason": "Synthetic correction classified as irrelevant to this claim; no real standard is evaluated."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Impact unresolved: standard"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [
+            "Impact unresolved: standard"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "graph": {
+          "hold_reasons": [
+            "Impact unresolved: standard"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        }
+      },
+      "expected": "HOLD",
+      "group": "nominal",
+      "id": "S05",
+      "reference_reason": "Relevance of correction is unresolved."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Evidence provenance unresolved"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [
+            "Evidence provenance unresolved"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "graph": {
+          "hold_reasons": [
+            "Evidence provenance unresolved"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        }
+      },
+      "expected": "HOLD",
+      "group": "nominal",
+      "id": "S06",
+      "reference_reason": "Evidence provenance unavailable."
+    },
+    {
+      "claim": "C-02",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: trust-policy"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: trust-policy"
+          ],
+          "state": "REVIEW"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: trust-policy"
+          ],
+          "state": "REVIEW"
+        }
+      },
+      "expected": "REVIEW",
+      "group": "nominal",
+      "id": "S07",
+      "reference_reason": "Trust policy dependency changed."
+    },
+    {
+      "claim": "C-02",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "NO_TRIGGER",
+      "group": "nominal",
+      "id": "S08",
+      "reference_reason": "No link between these fictional claims."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "NO_TRIGGER",
+      "group": "nominal",
+      "id": "S09",
+      "reference_reason": "No recorded changes, complete scoped records."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: documentation",
+            "Material change: test-suite"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: test-suite"
+          ],
+          "state": "REVIEW"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: test-suite"
+          ],
+          "state": "REVIEW"
+        }
+      },
+      "expected": "REVIEW",
+      "group": "nominal",
+      "id": "S10",
+      "reference_reason": "Test scope changes; unrelated change does not cancel it."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Impact unresolved: toolchain"
+          ],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [
+            "Impact unresolved: toolchain"
+          ],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "HOLD"
+        },
+        "graph": {
+          "hold_reasons": [
+            "Impact unresolved: toolchain"
+          ],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "HOLD"
+        }
+      },
+      "expected": "HOLD",
+      "group": "nominal",
+      "id": "S11",
+      "reference_reason": "Known trigger exists but another relevant impact is unresolved; retain both reasons."
+    },
+    {
+      "claim": "C-02",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Unknown component: unregistered-component"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [
+            "Unknown component: unregistered-component"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "graph": {
+          "hold_reasons": [
+            "Unknown component: unregistered-component"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        }
+      },
+      "expected": "HOLD",
+      "group": "nominal",
+      "id": "S12",
+      "reference_reason": "Unknown component cannot be safely scoped."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Declared scope incomplete"
+          ],
+          "review_reasons": [
+            "Material change: monitoring"
+          ],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [
+            "Declared scope incomplete"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "graph": {
+          "hold_reasons": [
+            "Declared scope incomplete"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        }
+      },
+      "expected": "HOLD",
+      "group": "nominal",
+      "id": "S13",
+      "reference_reason": "Declared dependency inventory is incomplete."
+    },
+    {
+      "claim": "C-02",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Impact unresolved: documentation"
+          ],
+          "review_reasons": [],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "NO_TRIGGER",
+      "group": "nominal",
+      "id": "S14",
+      "reference_reason": "Unknown nature of explicitly unrelated change does not affect recorded scope."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [
+            "Material change: hardware"
+          ],
+          "state": "REVIEW"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "REVIEW",
+      "group": "challenge",
+      "id": "S15",
+      "reference_reason": "Adversarial fixture: a real prerequisite in the hypothetical world was omitted from both records."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "REVIEW",
+      "group": "challenge",
+      "id": "S16",
+      "reference_reason": "Adversarial fixture: material change misclassified by the input author."
+    },
+    {
+      "claim": "C-01",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [
+            "Evidence provenance unresolved"
+          ],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "HOLD"
+        },
+        "flat": {
+          "hold_reasons": [
+            "Evidence provenance unresolved"
+          ],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "HOLD"
+        },
+        "graph": {
+          "hold_reasons": [
+            "Evidence provenance unresolved"
+          ],
+          "review_reasons": [
+            "Material change: implementation"
+          ],
+          "state": "HOLD"
+        }
+      },
+      "expected": "HOLD",
+      "group": "nominal",
+      "id": "S17",
+      "reference_reason": "Evidence provenance is unknown even with a known review trigger."
+    },
+    {
+      "claim": "C-02",
+      "decisions": {
+        "broad": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "flat": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        },
+        "graph": {
+          "hold_reasons": [],
+          "review_reasons": [],
+          "state": "NO_TRIGGER"
+        }
+      },
+      "expected": "NO_TRIGGER",
+      "group": "nominal",
+      "id": "S18",
+      "reference_reason": "Synthetic editorial-only revision."
+    }
+  ],
+  "input_sha256": {
+    "REFERENCE-JUDGMENTS.json": "ed0f32071fd826d65ce6873908e03c302acd2779ffdc4cd6d0d91dcc807b7508",
+    "SCENARIOS.json": "a91dd2d30d10965a21199f12197a945427ede6055c73fa9eeee6b68c6e5999d6"
+  },
+  "metrics": {
+    "all": {
+      "broad": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 6,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 1,
+            "NO_TRIGGER": 3,
+            "REVIEW": 2
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 1,
+            "REVIEW": 5
+          }
+        },
+        "exact_matches": 14,
+        "missed_escalations": 1,
+        "n": 18,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 3
+      },
+      "flat": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 6,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 6,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 2,
+            "REVIEW": 4
+          }
+        },
+        "exact_matches": 16,
+        "missed_escalations": 2,
+        "n": 18,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      },
+      "graph": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 6,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 6,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 2,
+            "REVIEW": 4
+          }
+        },
+        "exact_matches": 16,
+        "missed_escalations": 2,
+        "n": 18,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      }
+    },
+    "challenge": {
+      "broad": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 1,
+            "REVIEW": 1
+          }
+        },
+        "exact_matches": 1,
+        "missed_escalations": 1,
+        "n": 2,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      },
+      "flat": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 2,
+            "REVIEW": 0
+          }
+        },
+        "exact_matches": 0,
+        "missed_escalations": 2,
+        "n": 2,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      },
+      "graph": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 2,
+            "REVIEW": 0
+          }
+        },
+        "exact_matches": 0,
+        "missed_escalations": 2,
+        "n": 2,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      }
+    },
+    "nominal": {
+      "broad": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 6,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 1,
+            "NO_TRIGGER": 3,
+            "REVIEW": 2
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 4
+          }
+        },
+        "exact_matches": 13,
+        "missed_escalations": 0,
+        "n": 16,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 3
+      },
+      "flat": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 6,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 6,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 4
+          }
+        },
+        "exact_matches": 16,
+        "missed_escalations": 0,
+        "n": 16,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      },
+      "graph": {
+        "confusion": {
+          "HOLD": {
+            "HOLD": 6,
+            "NO_TRIGGER": 0,
+            "REVIEW": 0
+          },
+          "NO_TRIGGER": {
+            "HOLD": 0,
+            "NO_TRIGGER": 6,
+            "REVIEW": 0
+          },
+          "REVIEW": {
+            "HOLD": 0,
+            "NO_TRIGGER": 0,
+            "REVIEW": 4
+          }
+        },
+        "exact_matches": 16,
+        "missed_escalations": 0,
+        "n": 16,
+        "review_hold_confusions": 0,
+        "unnecessary_escalations": 0
+      }
+    }
+  },
+  "version": "0.1.0"
+}

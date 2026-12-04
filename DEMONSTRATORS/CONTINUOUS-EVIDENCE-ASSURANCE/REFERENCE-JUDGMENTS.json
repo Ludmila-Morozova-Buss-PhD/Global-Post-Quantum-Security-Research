@@ -1,0 +1,113 @@
+{
+  "status": "Author-designed synthetic expectations; not independent ground truth",
+  "judgments": [
+    {
+      "id": "S01",
+      "expected": "REVIEW",
+      "reason": "Direct implementation revision.",
+      "group": "nominal"
+    },
+    {
+      "id": "S02",
+      "expected": "REVIEW",
+      "reason": "Transitive toolchain prerequisite revision.",
+      "group": "nominal"
+    },
+    {
+      "id": "S03",
+      "expected": "NO_TRIGGER",
+      "reason": "Unrelated documentation component.",
+      "group": "nominal"
+    },
+    {
+      "id": "S04",
+      "expected": "NO_TRIGGER",
+      "reason": "Synthetic correction classified as irrelevant to this claim; no real standard is evaluated.",
+      "group": "nominal"
+    },
+    {
+      "id": "S05",
+      "expected": "HOLD",
+      "reason": "Relevance of correction is unresolved.",
+      "group": "nominal"
+    },
+    {
+      "id": "S06",
+      "expected": "HOLD",
+      "reason": "Evidence provenance unavailable.",
+      "group": "nominal"
+    },
+    {
+      "id": "S07",
+      "expected": "REVIEW",
+      "reason": "Trust policy dependency changed.",
+      "group": "nominal"
+    },
+    {
+      "id": "S08",
+      "expected": "NO_TRIGGER",
+      "reason": "No link between these fictional claims.",
+      "group": "nominal"
+    },
+    {
+      "id": "S09",
+      "expected": "NO_TRIGGER",
+      "reason": "No recorded changes, complete scoped records.",
+      "group": "nominal"
+    },
+    {
+      "id": "S10",
+      "expected": "REVIEW",
+      "reason": "Test scope changes; unrelated change does not cancel it.",
+      "group": "nominal"
+    },
+    {
+      "id": "S11",
+      "expected": "HOLD",
+      "reason": "Known trigger exists but another relevant impact is unresolved; retain both reasons.",
+      "group": "nominal"
+    },
+    {
+      "id": "S12",
+      "expected": "HOLD",
+      "reason": "Unknown component cannot be safely scoped.",
+      "group": "nominal"
+    },
+    {
+      "id": "S13",
+      "expected": "HOLD",
+      "reason": "Declared dependency inventory is incomplete.",
+      "group": "nominal"
+    },
+    {
+      "id": "S14",
+      "expected": "NO_TRIGGER",
+      "reason": "Unknown nature of explicitly unrelated change does not affect recorded scope.",
+      "group": "nominal"
+    },
+    {
+      "id": "S15",
+      "expected": "REVIEW",
+      "reason": "Adversarial fixture: a real prerequisite in the hypothetical world was omitted from both records.",
+      "group": "challenge"
+    },
+    {
+      "id": "S16",
+      "expected": "REVIEW",
+      "reason": "Adversarial fixture: material change misclassified by the input author.",
+      "group": "challenge"
+    },
+    {
+      "id": "S17",
+      "expected": "HOLD",
+      "reason": "Evidence provenance is unknown even with a known review trigger.",
+      "group": "nominal"
+    },
+    {
+      "id": "S18",
+      "expected": "NO_TRIGGER",
+      "reason": "Synthetic editorial-only revision.",
+      "group": "nominal"
+    }
+  ]
+}
