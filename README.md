@@ -3,7 +3,7 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.  
-Founding charter, version 1.1 | Updated 4 December 2026 | Prepared for Founder approval.
+Founding charter, version 1.2 | Updated 4 December 2026 | Prepared for Founder approval.
 
 **Open to international collaboration, industry participation, partnerships and sponsorship.**
 
@@ -18,6 +18,7 @@ Founding charter, version 1.1 | Updated 4 December 2026 | Prepared for Founder a
 | Propose a scientific hypothesis | [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) |
 | International collaboration and sponsorship | [Contact and partnership arrangements](CONTACT.md) · [LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) |
 | Participation rules | [Contributor Guidelines](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) |
+| Scientific freedom and public disclosure | [Founding statement and participation notice (Discussion #3)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/3) |
 
 ## Important notice: public disclosure and individual responsibility
 
@@ -75,7 +76,7 @@ Our publication practice is to preserve each approved Chronicle as a versioned M
 
 **[When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md)**
 
-Our founding scientific perspective asks how verification evidence can remain applicable when cryptographic standards, specifications, tools and implementations change. Version 1.2 includes the dedicated [Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2). Its hypothesis and proposed evaluation criteria are open to examination, not established findings. Independent human scientific review and experimental validation remain outstanding.
+Our founding scientific perspective asks how verification evidence can remain applicable when cryptographic standards, specifications, tools and implementations change. Version 1.3 retains the dedicated [Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) and adds an updated NIST standards and transition baseline, including dated correction notices and source-verification limits. Its hypothesis and proposed evaluation criteria are open to examination, not established findings. Independent human scientific review and experimental validation remain outstanding.
 
 Every future Chronicle should record the publication and revision dates, evidence cutoff, source provenance and verification limitations. Cite current relevant primary sources and international developments, distinguish reported findings from reproduced results, identify corrections transparently and use complete APA 7 references with corresponding in-text citations.
 
@@ -215,26 +216,46 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 
 - The independent repository, founding announcement ([Discussion #1](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)), Chronicles and Scientific Dialogue categories are established.
 - Eight foundational documents are in place, including the founding charter. The policies retain their stated proposal and approval status.
-- Chronicle 01 and its dedicated Discussion #2 are established; reciprocal links require functional verification.
+- Chronicle 01, version 1.3, and its dedicated Discussion #2 are established; reciprocal links require functional verification.
+- The [scientific freedom, intellectual integrity and individual responsibility announcement (Discussion #3)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/3) has been established and pinned alongside Discussion #1, as shown in the 4 December maintainer view.
 - The initiative is open in principle to international collaboration, technology vendor participation and sponsorship. Initial contact arrangements are documented.
 
 ### Before public launch
 
 - Confirm approval of the publication, policies and rights arrangements; obtain qualified legal review where required.
 - Reconcile the complete repository and Git history, Discussions and attachments for consistency, disclosure risk, rights clearance and accurate references. Verify navigation links and community permissions.
-- Confirm LinkedIn messaging accessibility and establish a verified confidential reporting route. Private vulnerability reporting is to be enabled and verified at public launch; until available, do not publish sensitive reports.
-- Make the public disclosure warning prominent in Discussions as well as repository documents.
+- Confirm LinkedIn messaging accessibility and establish a verified confidential route for sensitive community and privacy concerns, together with a verified interim security reporting route before launch. Private vulnerability reporting is to be enabled and verified at public launch; do not publish sensitive reports or send them through unverified channels.
+- Confirm that both pinned founding announcements and the public disclosure warning remain visible to the intended community after public release.
 - Record the Founder’s explicit release decision. Public launch is not authorised by this draft alone. The repository is being prepared privately; only this separate initiative is intended for public access. No confidential research archive or proprietary methodology is to be imported.
 
-### Continuing scientific research
+### Emergent strategy for scientific development
 
-Review current literature and comparators, develop testable research questions, conduct reproducible investigations, welcome independent scrutiny, record negative findings and maintain transparent corrections. The first Chronicle is a starting point, not a claim of completed scientific validation.
+Our scientific direction is intentional, but the precise path of development will unfold through research, evidence, practical experience and scientific dialogue. We draw on the distinction between deliberate and emergent strategy (Mintzberg & Waters, 1985): our founding purpose and safeguards remain explicit, while research priorities may develop in response to discoveries, uncertainties, constructive challenges and opportunities for collaboration.
 
-No empty folders or placeholder research results are required. The repository will develop through meaningful, documented additions.
+The following are initial development directions, not a fixed sequence, a promise of delivery or a claim that these capabilities already exist:
+
+| Scientific development direction | Intended contribution |
+| --- | --- |
+| Public scientific evidence-record template | Enable clear recording of claims, evidence, provenance, scope, assumptions and limitations. |
+| Reproducible educational demonstrator | Illustrate the continuing applicability of evidence through a bounded, independently inspectable public example. |
+| Living scientific literature and standards register | Track authoritative sources, revisions, corrections and changing scientific context. |
+| Existing scientific methods and comparative research | Examine prior work and credible alternatives before making any claim of novelty or added value. |
+| Negative results and failed replication register | Document unsuccessful tests, counterevidence and replication limitations without concealing inconvenient findings. |
+| Conflict-of-interest disclosure mechanism | Support transparent recognition of relationships that may affect scientific judgment. |
+| International partnerships and sponsorship framework | Develop responsible collaboration and support arrangements while preserving scientific independence. |
+| Independent human scientific review | Invite qualified human scrutiny of published hypotheses, methods and evidence; distinguish review from endorsement or validation. |
+
+New directions may arise, existing priorities may change, and proposed work may be reconsidered when the evidence warrants it. We will document significant changes and their reasons. Formal scientific contributions require APA 7 references and matching in-text citations. Original propositions remain hypotheses until supported by appropriate evidence; independent replication and transparent corrections remain important.
+
+The scientific development directions are not prerequisites for completing all research before public launch. The separate legal, intellectual property, confidentiality, security and release safeguards above remain in force; emergent strategy does not waive them. Conflicts of interest and sponsorship terms must be addressed before the relevant collaborations are undertaken. Public experiments must disclose enough approved material for meaningful scrutiny and reproduction without exposing confidential or proprietary research methods.
+
+The first Chronicle is a starting point, not a claim of completed scientific validation. No empty folders or placeholder research results are required. The repository will develop through meaningful, documented additions.
 
 ## References (APA 7)
 
 GitHub. (n.d.). *Managing categories for discussions*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/discussions/managing-discussions-for-your-community/managing-categories-for-discussions
+
+Mintzberg, H., & Waters, J. A. (1985). Of strategies, deliberate and emergent. *Strategic Management Journal, 6*(3), 257–272. https://doi.org/10.1002/smj.4250060306
 
 National Cybersecurity Center of Excellence. (n.d.). *Migration to post-quantum cryptography*. Retrieved December 4, 2026, from https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc
 
@@ -259,4 +280,5 @@ Welcome to the dialogue.
 **Dr. Ludmila Morozova-Buss**  
 Independent Postdoctoral Researcher  
 Founder, Global Post-Quantum Security Research
+
 
