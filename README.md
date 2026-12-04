@@ -3,7 +3,7 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.  
-Founding charter, version 1.4 | Updated 4 December 2026 | Prepared for Founder approval; Selective Openness approved as the licensing direction.
+Founding charter, version 1.5 | Updated 4 December 2026 | Prepared for Founder approval; Selective Openness approved as the licensing direction.
 
 **Open to international collaboration, industry participation, partnerships and sponsorship.**
 
@@ -20,6 +20,8 @@ Founding charter, version 1.4 | Updated 4 December 2026 | Prepared for Founder a
 | Explore | Access |
 | --- | --- |
 | First scientific Chronicle | [When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md) |
+| First executable research demonstrator | [Continuous Cryptographic Evidence Assurance v0.1.0](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md) |
+| Examine the research methods and results | [Research protocol](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESEARCH-PROTOCOL.md) · [Experimental results](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESULTS.json) |
 | Comment on Chronicle 01 | [Scientific Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) |
 | Propose a scientific hypothesis | [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) |
 | International collaboration and sponsorship | [Contact and partnership arrangements](CONTACT.md) · [LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) |
@@ -115,6 +117,26 @@ Our publication practice is to preserve each approved Chronicle as a versioned M
 Our founding scientific perspective asks how verification evidence can remain applicable when cryptographic standards, specifications, tools and implementations change. Version 1.3 retains the dedicated [Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) and adds an updated NIST standards and transition baseline, including dated correction notices and source-verification limits. Its hypothesis and proposed evaluation criteria are open to examination, not established findings. Independent human scientific review and experimental validation remain outstanding.
 
 Every future Chronicle should record the publication and revision dates, evidence cutoff, source provenance and verification limitations. Cite current relevant primary sources and international developments, distinguish reported findings from reproduced results, identify corrections transparently and use complete APA 7 references with corresponding in-text citations.
+
+## First executable research demonstrator
+
+**[Continuous Cryptographic Evidence Assurance — v0.1.0](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md)** | Prepared 4 December 2026 | Candidate for Founder review; not approved for public release.
+
+Our first demonstrator translates Chronicle 01's H1 into a bounded, executable educational experiment: when a recorded change occurs, which existing evidence requires reassessment? It uses fictional claims, evidence and dependencies, not actual cryptographic implementations or sensitive enterprise data. It preserves historical evidence and distinguishes REVIEW, HOLD and NO TRIGGER; none of these outputs certifies security (Global Post-Quantum Security Research, 2026).
+
+| Observed synthetic comparison (18 cases) | Dependency graph | Flat evidence register | Broad reassessment rule |
+| --- | ---: | ---: | ---: |
+| Exact agreement with author-designed reference judgments | 16 | 16 | 14 |
+| Missed necessary escalations | 2 | 2 | 1 |
+| Unnecessary escalations | 0 | 0 | 3 |
+
+All 14 automated tests passed in the documented CPython 3.13.5 environment. Repeated local execution produced byte-identical JSON output. These are bounded computational findings, not independent scientific validation. Both scoped methods missed an omitted dependency and an incorrect materiality classification; no superiority of the graph over an equivalently informed flat register was established. No reviewer time or maintenance cost was measured. Reference judgments were designed by the same AI-assisted research process; the broad rule is an illustrative control, not a mature assurance methodology.
+
+**Explore the experiment:** [instructions and limitations](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md), [research protocol](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESEARCH-PROTOCOL.md), [synthetic scenarios](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/SCENARIOS.json), [reference judgments](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/REFERENCE-JUDGMENTS.json), [results](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESULTS.json), and [execution record](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RUN-RECORD.md). The source code, tests and integrity manifest are preserved in the same directory.
+
+**Contribute to knowledge.** Once participation is authorised and artifact-specific permissions are cleared, researchers and industry practitioners may propose a publicly shareable counterexample, challenge a reference judgment, identify a credible existing method or suggest an independently designed scenario. No coding is necessary to contribute a meaningful scientific question. Formal scientific submissions require APA 7 references and matching in-text citations. Negative findings and evidence against H1 are welcome. Use the existing [Chronicle 01 discussion](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) for dialogue; do not disclose sensitive information.
+
+The nine demonstrator files are preserved as a single experimental baseline. Independent replication, comparative investigation, rights clearance for external reproduction and contributions, and public-release authorisation remain outstanding. No additional licence is granted by this README.
 
 ## Intellectual foundations
 
@@ -244,6 +266,7 @@ Research publications and educational examples do not constitute security certif
 | [SECURITY.md](SECURITY.md) | Security and responsible disclosure |
 | [CONTACT.md](CONTACT.md) | Professional enquiries, partnerships and reporting routes |
 | [CHRONICLES/](CHRONICLES/) | Permanent, versioned scientific publications |
+| [DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md) | First executable experiment, source, scenarios, tests and reproducibility records |
 
 Use descriptive filenames with hyphens between words, uppercase names for principal governance and research documents, lowercase extensions and no leading dates. Established platform-specific filenames such as CODE_OF_CONDUCT.md are exceptions. See the Contributor Guidelines for details.
 
@@ -258,6 +281,8 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 - The initiative is open in principle to international collaboration, technology vendor participation and sponsorship. Initial contact arrangements are documented.
 - Academic citation metadata (`CITATION.cff`) has been committed; the Founder confirmed GitHub citation functionality in the private repository. Public accessibility and version-specific citation verification remain part of the release checks.
 
+- Continuous Cryptographic Evidence Assurance v0.1.0 is committed as a nine-file experimental baseline. Its synthetic results, failure cases and execution record are preserved. External reproduction rights and independent scientific examination are outstanding.
+
 ### Before public launch
 
 - Confirm approval of the publication, remaining policies and artifact-specific rights arrangements; obtain qualified legal review. The founding licensing direction is already approved.
@@ -270,12 +295,12 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 
 Our scientific direction is intentional, but the precise path of development will unfold through research, evidence, practical experience and scientific dialogue. We draw on the distinction between deliberate and emergent strategy (Mintzberg & Waters, 1985): our founding purpose and safeguards remain explicit, while research priorities may develop in response to discoveries, uncertainties, constructive challenges and opportunities for collaboration.
 
-The following are initial development directions, not a fixed sequence, a promise of delivery or a claim that these capabilities already exist:
+The following are initial development directions, not a fixed sequence, a promise of delivery or a claim of completed scientific validation. The first demonstrator is now established as a private candidate; the remaining directions evolve with the research:
 
 | Scientific development direction | Intended contribution |
 | --- | --- |
 | Public scientific evidence-record template | Enable clear recording of claims, evidence, provenance, scope, assumptions and limitations. |
-| Reproducible educational demonstrator | Illustrate the continuing applicability of evidence through a bounded, independently inspectable public example. |
+| Reproducible educational demonstrator | Initial v0.1.0 candidate preserved; pursue independent scrutiny, reproduction and comparative investigation after appropriate clearance. |
 | Living scientific literature and standards register | Track authoritative sources, revisions, corrections and changing scientific context. |
 | Existing scientific methods and comparative research | Examine prior work and credible alternatives before making any claim of novelty or added value. |
 | Negative results and failed replication register | Document unsuccessful tests, counterevidence and replication limitations without concealing inconvenient findings. |
@@ -287,11 +312,13 @@ New directions may arise, existing priorities may change, and proposed work may 
 
 The scientific development directions are not prerequisites for completing all research before public launch. The separate legal, intellectual property, confidentiality, security and release safeguards above remain in force; emergent strategy does not waive them. Conflicts of interest and sponsorship terms must be addressed before the relevant collaborations are undertaken. Public experiments must disclose enough approved material for meaningful scrutiny and reproduction without exposing confidential or proprietary research methods.
 
-The first Chronicle is a starting point, not a claim of completed scientific validation. No empty folders or placeholder research results are required. The repository will develop through meaningful, documented additions.
+The first Chronicle and executable demonstrator are starting points, not claims of completed scientific validation. No empty folders or placeholder research results are required. The repository will develop through meaningful, documented additions.
 
 ## References (APA 7)
 
 GitHub. (n.d.). *Managing categories for discussions*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/discussions/managing-discussions-for-your-community/managing-categories-for-discussions
+
+Global Post-Quantum Security Research. (2026, December 4). *Continuous cryptographic evidence assurance* (Version 0.1.0) [Unpublished AI-assisted research software and experimental record]. [Demonstrator](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md).
 
 Mintzberg, H., & Waters, J. A. (1985). Of strategies, deliberate and emergent. *Strategic Management Journal, 6*(3), 257–272. https://doi.org/10.1002/smj.4250060306
 
@@ -318,5 +345,6 @@ Welcome to the dialogue.
 **Dr. Ludmila Morozova-Buss**  
 Independent Postdoctoral Researcher  
 Founder, Global Post-Quantum Security Research
+
 
 
