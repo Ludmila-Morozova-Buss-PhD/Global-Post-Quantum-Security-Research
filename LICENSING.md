@@ -5,21 +5,28 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Founding policy proposal:** 4 December 2026  
-**Version:** 1.0, proposed for Founder approval and qualified legal review  
+**Version:** 1.1  
+**Founder decision:** 4 December 2026 (Europe/Paris) — Selective Openness approved as the founding licensing posture.  
+**Status:** Policy direction approved; qualified legal review, artifact-specific clearance and public-release authorisation remain pending.  
 **Scope:** Repository publications, educational resources, software, datasets and contributions.
 
 ## 1. Public access and intellectual rights
 
 Our purpose is to advance scientific knowledge, education and responsible preparation for the post-quantum world. We welcome researchers, technology vendors, industry partners and sponsors. Access to scientific knowledge and permission to redistribute or adapt protected material are distinct matters.
 
-We propose a publication-specific rights architecture rather than a single blanket licence. This document describes the intended policy; it does not itself grant a new licence, transfer ownership, approve external file contributions or authorise public launch. No general open-source or Creative Commons licence has been adopted. Existing third-party licences, statutory rights and applicable platform terms remain effective.
+**Selective Openness · Rights Reserved by Default · Publication-Specific Licensing**
 
-## 2. Proposed default and selective licensing
+On 4 December 2026, the Founder approved Selective Openness as the initiative’s founding licensing posture. Public access to approved scientific knowledge, lawful citation, constructive dialogue, education and international collaboration are encouraged. Unless expressly stated otherwise, applicable intellectual property rights remain reserved by their respective rights holders, subject to applicable law, statutory exceptions, existing licences and GitHub’s applicable Terms of Service.
 
-| Material | Proposed default | Possible separately approved arrangement |
+This decision establishes the policy direction, not a blanket grant of rights. This document does not itself grant a new licence, transfer ownership, approve external file contributions or authorise public launch. No general open-source or Creative Commons licence has been adopted. Individual grants may be considered as scientific development and the Emergent Strategy evolve.
+
+## 2. Default rights position and selective licensing
+
+| Material | Approved policy default | Possible separately approved arrangement |
 | --- | --- | --- |
 | Original Chronicles and research publications | Rights reserved by the applicable rights holders | Creative Commons Attribution 4.0 International (CC BY 4.0) |
 | Educational materials | Rights reserved unless expressly licensed | CC BY 4.0 or another appropriate content licence |
+| Governance and policy documents | Rights reserved by the applicable rights holders | Specific reuse permission or separately approved content licence |
 | Original software and demonstrators | No additional software licence granted by default | Apache License 2.0 or another suitable software licence |
 | Original data and metadata | Applicable rights retained; no blanket reuse permission | Dataset-specific licence following rights and privacy review |
 | Third-party content | Existing applicable licence, permissions and statutory exceptions | Separate permission where required |
@@ -42,7 +49,7 @@ Before publication, document the actual author, rights holder or other legal bas
 
 For rights-reserved original content, an approved notice may state the actual rights holder and year, followed by: “Rights reserved except as expressly permitted by applicable law, platform terms or a separately applicable licence.” Do not claim ownership of material simply because it appears in this repository. For expressly licensed artifacts, identify the exact licence and link or attach its authoritative text, subject to its requirements. Record approvals in the publication record.
 
-Do not create a repository-wide LICENSE file that implies permissions not approved for all covered materials. If a third-party licence requires a LICENSE or NOTICE file, preserve it in the appropriate scope. This document is a policy, not a substitute for any required licence text.
+No repository-wide LICENSE file is adopted at this stage. GitHub does not require a repository owner to select a licence (GitHub, n.d.). This policy is the central statement of the default rights position; do not create a repository-wide LICENSE file that implies permissions not approved for all covered materials. If a third-party licence requires a LICENSE or NOTICE file, preserve it in the appropriate scope. This document is a policy, not a substitute for any required licence text.
 
 ## 5. Public disclosure and contributor responsibility
 
@@ -70,7 +77,11 @@ The initiative will not publish confidential internal methodology or import a pr
 
 ## 8. Decision and implementation status
 
-The proposed selective licensing architecture remains subject to explicit Founder approval and qualified legal review. Before changing visibility, confirm the applicable rights notices, contribution permissions and contact routes; reconcile the [founding README](README.md) and other policies; and review the complete Git history, Discussions and attachments for material unsuitable for public access. Record any adopted licence with its exact scope and effective date. Until then, no additional licence is granted by this document and no payment or external file submission arrangement is activated.
+**Decision record — 4 December 2026:** The Founder approved Selective Openness, with rights reserved by default and publication-specific licensing. This supersedes the proposed licensing posture in Version 1.0; it does not approve any particular Creative Commons or software licence, certify rights clearance or authorise public release. The approval is recorded in this policy to avoid a separate decision file.
+
+Qualified legal review remains outstanding. Before changing visibility, confirm the applicable rights notices, contribution permissions and contact routes; reconcile the [founding README](README.md) and other policies; and review the complete Git history, Discussions and attachments for material unsuitable for public access. Formal release requires a separate Founder decision. Record any subsequently adopted licence with its exact scope, rights-holder authorisation and effective date. Until separately authorised, no additional licence is granted by this document and no payment or external file submission arrangement is activated.
+
+The Emergent Strategy allows individual licensing decisions to evolve over time without retroactively restricting existing valid grants or altering the rights of third parties.
 
 ## References (APA 7)
 
@@ -81,3 +92,4 @@ Creative Commons. (n.d.). *Attribution 4.0 International*. https://creativecommo
 GitHub. (2026, April 27). *GitHub Terms of Service*. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
 
 GitHub. (n.d.). *Licensing a repository*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
+
