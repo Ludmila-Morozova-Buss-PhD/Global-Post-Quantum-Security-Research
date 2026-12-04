@@ -2,9 +2,32 @@
 
 **Independent · Institution-neutral · Open to scientific dialogue**
 
-Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.
+Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.  
+Founding charter, version 1.1 | Updated 4 December 2026 | Prepared for Founder approval.
+
+**Open to international collaboration, industry participation, partnerships and sponsorship.**
 
 [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) · [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) · [Founding announcement](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)
+
+## Start here
+
+| Explore | Access |
+| --- | --- |
+| First scientific Chronicle | [When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md) |
+| Comment on Chronicle 01 | [Scientific Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) |
+| Propose a scientific hypothesis | [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) |
+| International collaboration and sponsorship | [Contact and partnership arrangements](CONTACT.md) · [LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) |
+| Participation rules | [Contributor Guidelines](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) |
+
+## Important notice: public disclosure and individual responsibility
+
+**Think before you publish. If in doubt, do not disclose.**
+
+We strongly discourage the public disclosure of highly sensitive or confidential thoughts, scientific hypotheses, research ideas, unpublished discoveries, proprietary methods, restricted information and security-critical details. Material intended to remain confidential must not be posted. Public comments, discussions, files, attachments, issues, pull requests and commit messages are not confidential research deposits.
+
+Every participant is responsible for determining whether they have the rights, authority and clearance to publish their contribution, including employer, contractual, privacy, patent and security obligations. The initiative does not undertake to pre-screen every submission. To the extent permitted by applicable law, the initiative and its maintainers do not assume responsibility for the consequences of a participant's voluntary, inadvertent, negligent or unauthorised disclosure merely because it was submitted here. Mandatory legal obligations remain unaffected.
+
+Publicly disclosed information may be copied, downloaded or retained outside our control. Editing or deletion cannot guarantee its complete removal. Do not send sensitive information through LinkedIn or any unverified channel. See our [Security Policy](SECURITY.md), [Contributor Guidelines](CONTRIBUTING.md) and [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md).
 
 ## Our purpose
 
@@ -14,7 +37,15 @@ Global Post-Quantum Security Research is an independent international research i
 
 Our purpose is to examine scientific knowledge critically, make complex research accessible without sacrificing mathematical precision, support original contributions, encourage human talent and develop practical approaches to responsible decision-making.
 
-We welcome mathematicians, physicists, cryptographers, engineers, cybersecurity professionals, legal scholars, educators, researchers, students, institutional leaders and everyone seeking to understand the post-quantum world.
+We welcome mathematicians, physicists, cryptographers, engineers, cybersecurity professionals, legal scholars, educators, researchers, students, institutional leaders, technology vendors, industry practitioners, foundations, prospective sponsors and everyone seeking to understand the post-quantum world.
+
+## Origins of the initiative
+
+The immediate catalyst for our independent research of 3–4 December 2026 was the National Security Agency cybersecurity advisory *Immediate Actions to Push Toward Post-Quantum* (National Security Agency, 2026), released on 2 December 2026 according to its resource hub (National Security Agency, n.d.). Its emphasis on cryptographic inventories, transport security, trust infrastructure, certificates and signing, software updates, and residual-risk management prompted our inquiry into the continuing applicability of security evidence.
+
+The advisory's particular national security context must be respected. It is a starting point for independent international research, not a universal mandate, institutional affiliation or endorsement. The [NSA Post-Quantum Cryptography Resource Hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/) remains a source for continuing investigation.
+
+Chronicle 01 sets this catalyst within selected international developments through 4 December 2026, with a dated bibliography, corresponding APA 7 citations and source verification notes. Consult the Chronicle for the full evidence baseline and limitations; the source selection is not exhaustive.
 
 ## Chronicles and scientific dialogue
 
@@ -38,7 +69,15 @@ Scientific Dialogue uses the open-ended format, enabling community members with 
 | Issues | Specific, actionable corrections and research or technical tasks |
 | Pull requests | Proposed changes to repository files, subject to review and applicable contribution terms |
 
-Our intended publication practice is to preserve each approved Chronicle as a versioned Markdown document in the repository and link it to its corresponding discussion. The publication and the discussion will link to one another. Material corrections will be recorded with dates, reasons and relevant evidence. A Chronicle is not automatically peer-reviewed simply because it has been published here.
+Our publication practice is to preserve each approved Chronicle as a versioned Markdown document in the repository and link it to its corresponding discussion in both directions. Material corrections will be recorded with dates, reasons and relevant evidence. A Chronicle is not automatically peer-reviewed simply because it has been published here.
+
+### Chronicle 01 | 4 December 2026
+
+**[When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md)**
+
+Our founding scientific perspective asks how verification evidence can remain applicable when cryptographic standards, specifications, tools and implementations change. Version 1.2 includes the dedicated [Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2). Its hypothesis and proposed evaluation criteria are open to examination, not established findings. Independent human scientific review and experimental validation remain outstanding.
+
+Every future Chronicle should record the publication and revision dates, evidence cutoff, source provenance and verification limitations. Cite current relevant primary sources and international developments, distinguish reported findings from reproduced results, identify corrections transparently and use complete APA 7 references with corresponding in-text citations.
 
 ## Intellectual foundations
 
@@ -118,6 +157,8 @@ We distinguish:
 | Independently replicated | A specified result reproduced by an independent party under documented conditions |
 | Corrected or superseded | A record whose scope or conclusions have changed, with history retained where appropriate |
 
+**Hypothesis-first inquiry.** Every original scientific proposition, interpretation, explanatory idea, prediction or proposed relationship must be framed as a hypothesis or provisional research proposition open to critical examination. Established facts, demonstrated proofs and documented observations should be identified accurately rather than relabelled as hypotheses. We acknowledge known uncertainties and the existence of unknown unknowns.
+
 Formal scientific texts require complete APA 7 references and matching in-text citations. Questions and informal comments need not use formal reference formatting; substantive factual claims should nevertheless be supported by traceable evidence. Citations must be checked against original sources wherever feasible. AI-generated citations and assertions are not evidence of their own accuracy.
 
 AI tools may assist research, translation, editing, implementation and critical examination. Material assistance should be disclosed. Human authors remain responsible for their work. Agreement among AI models does not establish independent scientific validation or substitute for human expertise.
@@ -128,9 +169,19 @@ We welcome respectful scientific disagreement, evidence-based criticism, request
 
 Contributors should respect intellectual property, attribute sources, declare relevant conflicts of interest, avoid personal attacks and protect confidential or personal information. Do not publish credentials, non-public security information or exploit details that require responsible disclosure.
 
-Our intended moderation practice is proportionate and transparent: explain decisions wherever appropriate and safe, distinguish moderation from scientific evaluation, and preserve a correction or moderation record when it can be retained without compromising privacy, security or legal obligations. These principles will be developed into dedicated community and contribution policies before the public launch.
+Our intended moderation practice is proportionate and transparent: explain decisions wherever appropriate and safe, distinguish moderation from scientific evaluation, and preserve a correction or moderation record when it can be retained without compromising privacy, security or legal obligations. These principles are documented in our [Code of Conduct](CODE_OF_CONDUCT.md) and [Contributor Guidelines](CONTRIBUTING.md), subject to their stated approval and implementation status.
 
 Recognition of a contribution is not endorsement of every claim it contains. Participation does not imply affiliation, employment, compensation or institutional approval. Acceptance of an idea or change requires appropriate review; it is not guaranteed by posting it.
+
+**Participation does not guarantee a response.** Not every comment, discussion, question, hypothesis, proposal or professional enquiry will receive an individual acknowledgement, response or scientific evaluation. Time, expertise, evidence, resources and research priorities may limit engagement. Silence does not imply agreement, disagreement, endorsement, rejection, acceptance or scientific validation. This does not remove applicable legal duties or moderation commitments.
+
+## International collaboration, partnerships and sponsorship
+
+We welcome responsible collaboration with universities, research institutions, technology vendors, cybersecurity and quantum technology companies, startups, industry leaders, foundations and prospective sponsors. Financial and in-kind sponsorship may support scientific and mathematical research, reproducibility, education, computing and testing resources, Chronicles and international knowledge exchange.
+
+**Sponsorship supports scientific advancement. It does not purchase scientific conclusions.** Funding or supplied resources do not confer preferential scientific assessment, publication, moderation, authorship, ownership or access to confidential research. Relevant conflicts of interest should be disclosed and appropriate recognition may be agreed.
+
+For initial non-confidential professional enquiries, contact the [Founder through LinkedIn](https://www.linkedin.com/in/ludmilamorozova/). See [CONTACT.md](CONTACT.md) for all communication arrangements. LinkedIn is not a confidential reporting service. All partnerships and sponsorships require separate approval and written terms. No payment mechanism, active sponsorship or donation arrangement is established here.
 
 ## Independence, publication and intellectual property
 
@@ -138,21 +189,46 @@ This initiative is institution-neutral. References to governmental agencies, uni
 
 Public access is intended for this repository. Only material cleared for publication should be placed here, including in commit history and discussions. Separate private research archives, confidential methods and unpublished third-party material are outside its publication scope.
 
-Public visibility and open-source licensing are distinct. At this founding stage no project-wide licence or contribution agreement has been adopted by this README. Future licence choices and contribution policies must distinguish original code, original research publications, third-party material and community contributions, respect applicable rights and account for GitHub's terms. No additional reuse permission is granted by this README beyond applicable law and platform terms. Do not submit confidential material or material you are not authorised to share.
+Public visibility and open-source licensing are distinct. Our [Licensing and Reuse Policy](LICENSING.md) proposes publication-specific permissions: rights reserved by default for original publications, selective licensing of educational resources and software, and respect for contributor and third-party rights. No project-wide licence or contribution agreement has been adopted by this README, and no new licence is granted by the policy proposal. Existing rights, statutory exceptions and platform terms remain applicable. See the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md). Do not submit confidential material or material you are not authorised to share.
 
 Research publications and educational examples do not constitute security certification, production deployment instructions, or individual legal or regulatory advice. No claim is made that this initiative, its repository or any algorithm is unconditionally secure.
 
+## Repository guide
+
+| Document | Purpose |
+| --- | --- |
+| [README.md](README.md) | Founding charter, scientific mission and navigation |
+| [RESEARCH-AND-PUBLICATION-POLICY.md](RESEARCH-AND-PUBLICATION-POLICY.md) | Research integrity, evidence, publication and corrections |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community participation and transparent moderation |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Scientific contributions, vendors, sponsorship and submission requirements |
+| [INTELLECTUAL-PROPERTY-POLICY.md](INTELLECTUAL-PROPERTY-POLICY.md) | Legal and intellectual property foundations |
+| [LICENSING.md](LICENSING.md) | Proposed selective licensing and reuse arrangements |
+| [SECURITY.md](SECURITY.md) | Security and responsible disclosure |
+| [CONTACT.md](CONTACT.md) | Professional enquiries, partnerships and reporting routes |
+| [CHRONICLES/](CHRONICLES/) | Permanent, versioned scientific publications |
+
+Use descriptive filenames with hyphens between words, uppercase names for principal governance and research documents, lowercase extensions and no leading dates. Established platform-specific filenames such as CODE_OF_CONDUCT.md are exceptions. See the Contributor Guidelines for details.
+
 ## Development and publication roadmap
 
-The founding announcement and discussion categories have been established. The following items are planned, subject to review and approval:
+### Founding checkpoint: 4 December 2026
 
-1. Establish the scientific, editorial, contribution and moderation policies.
-2. Establish the legal and intellectual property arrangements, with appropriate legal review.
-3. Prepare the versioned Chronicles collection and its discussion links.
-4. Review the initial research baseline, existing comparators and evidence requirements.
-5. Publish the first Chronicle and invite constructive scientific dialogue.
-6. Review all intended public content and repository history, then launch publicly.
-7. Continue research through reproducible experiments, independent scrutiny and transparent corrections.
+- The independent repository, founding announcement ([Discussion #1](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)), Chronicles and Scientific Dialogue categories are established.
+- Eight foundational documents are in place, including the founding charter. The policies retain their stated proposal and approval status.
+- Chronicle 01 and its dedicated Discussion #2 are established; reciprocal links require functional verification.
+- The initiative is open in principle to international collaboration, technology vendor participation and sponsorship. Initial contact arrangements are documented.
+
+### Before public launch
+
+- Confirm approval of the publication, policies and rights arrangements; obtain qualified legal review where required.
+- Reconcile the complete repository and Git history, Discussions and attachments for consistency, disclosure risk, rights clearance and accurate references. Verify navigation links and community permissions.
+- Confirm LinkedIn messaging accessibility and establish a verified confidential reporting route. Private vulnerability reporting is to be enabled and verified at public launch; until available, do not publish sensitive reports.
+- Make the public disclosure warning prominent in Discussions as well as repository documents.
+- Record the Founder’s explicit release decision. Public launch is not authorised by this draft alone. The repository is being prepared privately; only this separate initiative is intended for public access. No confidential research archive or proprietary methodology is to be imported.
+
+### Continuing scientific research
+
+Review current literature and comparators, develop testable research questions, conduct reproducible investigations, welcome independent scrutiny, record negative findings and maintain transparent corrections. The first Chronicle is a starting point, not a claim of completed scientific validation.
 
 No empty folders or placeholder research results are required. The repository will develop through meaningful, documented additions.
 
@@ -167,6 +243,12 @@ National Institute of Standards and Technology. (2024a). *Module-lattice-based d
 National Institute of Standards and Technology. (2024b). *Module-lattice-based key-encapsulation mechanism standard* (FIPS 203). https://doi.org/10.6028/NIST.FIPS.203
 
 National Institute of Standards and Technology. (2024c). *Stateless hash-based digital signature standard* (FIPS 205). https://doi.org/10.6028/NIST.FIPS.205
+
+National Security Agency. (n.d.). *Post-quantum cryptography resource hub*. Retrieved December 4, 2026, from https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/
+
+National Security Agency. (2026, December). *Immediate actions to push toward post-quantum* (Cybersecurity Advisory PP-26-4956, Version 1.0). https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
+
+For the extended international bibliography and source-access limitations, see [Chronicle 01](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md).
 
 ---
 
