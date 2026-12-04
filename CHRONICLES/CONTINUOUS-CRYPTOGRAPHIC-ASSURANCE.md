@@ -5,13 +5,13 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Prepared:** 4 December 2026  
-**Version:** 1.2, proposed for Founder approval and public release  
+**Version:** 1.3, proposed for Founder approval and public release  
 **Author for approval:** Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher, Founder, Global Post-Quantum Security Research  
 **Evidence cutoff:** 4 December 2026 (Europe/Paris); selected public primary sources.  
 **Article type:** Scientific perspective and research hypothesis  
 **Review status:** AI-assisted draft; independent human scientific review and experimental validation not completed.  
 **Discussion:** [Chronicle 01 | Scientific dialogue (Discussion #2)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2)  
-**Revision note (4 December 2026):** Version 1.2 adds the dedicated discussion link. Scientific content, references, evidence cutoff and review status remain unchanged.
+**Revision history (4 December 2026):** Version 1.2 added the dedicated discussion link. Version 1.3 adds a primary-source-checked NIST standards and transition update and clarifies source-verification limits. The research hypothesis and review status remain unchanged.
 
 ## 1. Origins: the NSA advisory of 2 December 2026
 
@@ -53,6 +53,21 @@ The documents show convergence on the need to advance migration, but they have d
 
 Our interpretation is that accelerated technological and mathematical change makes the continuing applicability of evidence a timely research question. This is a motivation for inquiry, not a finding of effectiveness.
 
+### NIST standards and transition baseline as of 4 December 2026
+
+The three 2024 FIPS publications remain the core standards issued by NIST through its PQC standardization process. This does not exclude other approved quantum-resistant mechanisms, such as stateful hash-based signatures within their applicable scope (Moody et al., 2026, Table 3). The NIST standardization project identifies Falcon (FIPS 206) as in development and HQC as selected for standardization on 11 March 2025, rather than as an already approved replacement for ML-KEM (NIST, n.d.; Moody et al., 2026, p. 17). In May 2026, nine additional signature candidates advanced to the third round of evaluation; selection for further evaluation is not standardization or implementation approval (Alagic et al., 2026).
+
+The October 2026 final NIST IR 8547 provides the following dated transition baseline. The dates must be understood within their respective policy scope, rather than as universal deadlines for every organisation (Moody et al., 2026, pp. 1–2, 15–17):
+
+| Scope | October 2026 baseline |
+| --- | --- |
+| Quantum-vulnerable public-key signature and key-establishment schemes listed in IR 8547 | Deprecation after 2030; disallowance under NIST standards and guidelines after 2035. |
+| Prioritised US federal systems within the applicable executive and OMB requirements | PQC key establishment by 31 December 2030; PQC digital signatures by 31 December 2031. |
+| NIST statement of 3 December 2026 | Confidence in current PQC standards reaffirmed; faster risk-prioritised migration encouraged; a revised deprecation timeline announced as forthcoming, not yet specified in that statement (NIST, 2026b). |
+
+A transition date is a dated policy statement, not an assurance of any particular implementation. Our proposed evidence records should distinguish issued standards, correction notices, developing standards, effective requirements and announced future changes. This distinction is itself relevant to H1, but does not validate it.
+
+
 ## 3. The question beyond migration
 
 The transition to post-quantum cryptography is a challenge not only of selecting and implementing algorithms but also of sustaining the quality of the knowledge on which security decisions depend. A security statement may be accurate for a particular version of an implementation and yet become insufficient for a later version. The historical evidence has not necessarily become false; its applicability must be examined again.
@@ -65,7 +80,7 @@ The question is relevant to researchers, engineers, technology vendors, security
 
 NIST (2024b) published FIPS 203 on 13 August 2024, specifying ML-KEM, a module-lattice-based key-encapsulation mechanism with three parameter sets: ML-KEM-512, ML-KEM-768 and ML-KEM-1024. The official publication page includes a planning note dated 17 November 2025 identifying an issue intended for correction in a future revision (NIST, 2024b, planning note).
 
-The existence of a correction notice is not evidence of a cryptographic break, nor does it establish that any particular implementation is defective. This Chronicle does not analyze the contents or security implications of the erratum. It uses the existence of the notice as a public example of why the exact edition and scope of a technical claim matter.
+The existence of a correction notice is not evidence of a cryptographic break, nor does it establish that any particular implementation is defective. This Chronicle does not analyze the contents or security implications of the erratum. It uses the existence of the notice as a public example of why the exact edition and scope of a technical claim matter. The FIPS 204 publication page likewise identifies minor issues intended for correction in a future revision, in its planning note of 31 July 2026 (NIST, 2024a, planning note). The presence of these potential updates must not be confused with publication of a revised standard or proof of a security failure.
 
 NIST's National Cybersecurity Center of Excellence (NCCoE, n.d.) already works on cryptographic discovery, migration, interoperability and related practices. Structured assurance cases also have established representation methods, including the Structured Assurance Case Metamodel (SACM) version 2.3 (Object Management Group [OMG], 2023). These efforts are relevant prior work, not presumed competitors with missing capabilities.
 
@@ -134,6 +149,8 @@ This Chronicle is a proposed scientific perspective, not security certification,
 
 Agence nationale de la sécurité des systèmes d'information. (2026, December 4). *Avis de l'ANSSI sur les avancées permises par l'IA et leur impact sur la cryptographie* [ANSSI assessment of advances enabled by AI and their impact on cryptography]. https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/
 
+Alagic, G., Bros, M., Ciadoux, P., Dang, Q., Dang, T., Kelsey, J., Lichtinger, J., Liu, Y.-K., Miller, C., Moody, D., Peralta, R., Perlner, R., Robinson, A., Silberg, H., Smith-Tone, D., & Waller, N. (2026). *Status report on the second round of the additional digital signature schemes for the NIST post-quantum cryptography standardization process* (NIST IR 8610). National Institute of Standards and Technology. https://doi.org/10.6028/NIST.IR.8610
+
 Anthropic. (n.d.). *Four papers on lattices: A Lean 4 formalization* [Research repository documentation]. GitHub. Retrieved December 4, 2026, from https://github.com/anthropics/formal-math/blob/main/lattices/README.md
 
 Anthropic. (2026, December 2). *Joint statement on transition to post-quantum cryptography* [Industry joint statement, Anthropic-hosted version]. https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
@@ -149,6 +166,8 @@ Moody, D., Perlner, R., Regenscheid, A., Robinson, A., & Cooper, D. (2026). *Tra
 National Cyber Security Centre. (2026, December 1). *NCSC statement on recent post-quantum cryptography research*. https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
 
 National Cybersecurity Center of Excellence. (n.d.). *Migration to post-quantum cryptography*. National Institute of Standards and Technology. Retrieved December 4, 2026, from https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc
+
+National Institute of Standards and Technology. (n.d.). *PQC standardization process*. Computer Security Resource Center. Retrieved December 4, 2026, from https://csrc.nist.gov/pqc-standardization
 
 National Institute of Standards and Technology. (2024a). *Module-lattice-based digital signature standard* (FIPS 204). https://doi.org/10.6028/NIST.FIPS.204
 
@@ -174,7 +193,7 @@ OpenAI. (2026, December 2). *Joint statement on transition to post-quantum crypt
 
 ## Source verification and continuing research
 
-The NSA hub and accompanying press release were accessed on 4 December 2026. The original defence-hosted PDF link was listed but could not be retrieved directly in this review; the advisory's action sections (pp. 1–4) were examined using the [American Hospital Association-hosted copy](https://www.aha.org/system/files/media/file/2026/12/national-security-agency-cybersecurity-advisory-immediate-actions-to-push-toward-post-quantum-december-2026.pdf). No byte-for-byte comparison with the official PDF was possible. The hub's listing establishes the release date of 2 December, whereas the advisory itself identifies December 2026 and version 1.0. The November vendor documents are cited through the hub listing only. The final IR 8547 publication announcement and bibliographic record were checked; the complete report was not independently audited. NIST's FIPS 203 landing page and its dated planning note were checked: https://csrc.nist.gov/pubs/fips/203/final. The public mathematical papers and Lean proofs have not been independently executed or verified here. The two industry statement versions were compared as accessible at the cutoff; their differing lists should not be silently harmonised. The references to NCCoE and SACM identify relevant existing programmes and standards, not an exhaustive technical comparison.
+The NSA hub and accompanying press release were accessed on 4 December 2026. The original defence-hosted PDF link was listed but could not be retrieved directly in this review; the advisory's action sections (pp. 1–4) were examined using the [American Hospital Association-hosted copy](https://www.aha.org/system/files/media/file/2026/12/national-security-agency-cybersecurity-advisory-immediate-actions-to-push-toward-post-quantum-december-2026.pdf). No byte-for-byte comparison with the official PDF was possible. The hub's listing establishes the release date of 2 December, whereas the advisory itself identifies December 2026 and version 1.0. The November vendor documents are cited through the hub listing only. The final IR 8547 publication announcement, official report introduction and transition tables (pp. 1–2, 15–17) were checked for this revision; this is not a full technical audit. The NIST standardization project and the IR 8610 abstract and publication record were checked for the status of candidate algorithms. The FIPS 203 and FIPS 204 publication pages and dated planning notes were checked: https://csrc.nist.gov/pubs/fips/203/final and https://csrc.nist.gov/pubs/fips/204/final. Their errata spreadsheets were not independently evaluated. The official NSA advisory PDF was retried and remained inaccessible through the retrieval service; no original-file authentication is claimed. The public mathematical papers and Lean proofs have not been independently executed or verified here. The two industry statement versions were compared as accessible at the cutoff; their differing lists should not be silently harmonised. The references to NCCoE and SACM identify relevant existing programmes and standards, not an exhaustive technical comparison.
 
 For subsequent Chronicles, record the evidence cutoff, publication and revision dates, source identity, document status and direct source links. Prefer original research, standards and official statements; distinguish reported results from reproduced results and future targets from completed work. Use complete APA 7 references and matching in-text citations. Revisit affected claims when sources change, preserve prior versions and document substantive corrections. The selection above is a dated, relevant international evidence baseline, not a claim of exhaustive global coverage.
 
