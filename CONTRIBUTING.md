@@ -5,8 +5,9 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founding policy proposal: 4 December 2026  
-Version: 1.1, revised founding proposal for Founder approval  
-Revision date: 4 December 2026 — public disclosure and individual responsibility clarified  
+Version: 1.2, revised founding proposal for Founder approval  
+Revision date: 4 December 2026 — aligned with the approved Selective Openness licensing direction and designated professional contact  
+Status: Selective Openness approved on 4 December 2026; this revision does not constitute qualified legal clearance, approval of external file submissions or authorisation for public release.  
 Scope: scientific contributions, industry participation, sponsorship proposals, Chronicles, Discussions, Issues and changes to repository files.
 
 ## 1. Welcome
@@ -17,7 +18,7 @@ Our shared purpose is to advance human knowledge through scientific rigour, demo
 
 **We welcome sponsorship and partnership proposals from organisations and individuals who share our scientific and educational mission.** Financial and in-kind support can help extend the reach of independent research, education and international knowledge exchange. Participation and scientific recognition are not conditional on financial support.
 
-Read the [founding README](README.md), [Research and Publication Policy](RESEARCH-AND-PUBLICATION-POLICY.md), [Code of Conduct](CODE_OF_CONDUCT.md) and [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md) before submitting formal work. These documents distinguish scientific quality, community behaviour and legal permissions. Our research principles are informed by the European Code of Conduct for Research Integrity (ALLEA, 2023).
+Read the [founding README](README.md), [Research and Publication Policy](RESEARCH-AND-PUBLICATION-POLICY.md), [Code of Conduct](CODE_OF_CONDUCT.md), [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md), [Licensing and Reuse Policy](LICENSING.md) and [Contact](CONTACT.md) before submitting formal work. These documents distinguish scientific quality, community behaviour and legal permissions. Our research principles are informed by the European Code of Conduct for Research Integrity (ALLEA, 2023).
 
 ### Important Notice — Public Disclosure and Individual Responsibility
 
@@ -44,14 +45,14 @@ Nothing in this notice excludes duties or liability that cannot lawfully be excl
 | Ask a question or seek an explanation | [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions), Q&A category |
 | Suggest a new Chronicle or educational resource | Scientific Dialogue or Ideas |
 | Share a vendor technical contribution, migration case study or reproducibility resource | Scientific Dialogue or Ideas; disclose relevant affiliations and interests |
-| Express interest in sponsorship or an institutional partnership | Ideas, with a non-confidential statement of interest; detailed terms through a mutually agreed private channel |
+| Express interest in sponsorship or an institutional partnership | [Founder on LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) or Ideas, with a non-confidential statement of interest; detailed terms through a mutually agreed appropriate channel |
 | Report a specific non-sensitive error, broken link or reproducible defect in our artifacts | Issues, after public launch and confirmation of submission terms |
 | Propose a concrete revision to an existing repository file | Pull request, after applicable contribution terms are established |
 | Report a sensitive vulnerability, harassment or confidential information | Non-public reporting route, once established; never post sensitive details publicly |
 
 Chronicles use the Announcement format: authorised maintainers initiate threads, while readers with access may comment and reply. Scientific Dialogue uses the open-ended format and permits community members with access to initiate threads (GitHub, n.d.-a). Public participation begins after the repository becomes public and remains subject to platform and community rules. The lock associated with an Announcement category is not a prohibition on reader comments.
 
-The repository is currently in preparation. External file contributions should not be solicited until the applicable licensing and submission terms have been established. Ordinary discussion and formal incorporation of another person's work are separate activities.
+The repository is currently in preparation. The Founder approved Selective Openness on 4 December 2026: rights reserved by default, with publication-specific licensing. This decision does not itself establish the permissions needed to accept external file contributions. Do not solicit such submissions until the applicable contribution terms are clear and approved. Ordinary discussion and formal incorporation of another person's work are separate activities. See [LICENSING.md](LICENSING.md).
 
 ## 3. Begin with the existing knowledge
 
@@ -145,11 +146,11 @@ Sponsorship proposals are welcome from individuals and organisations regardless 
 
 ### Expressing interest
 
-After public launch, prospective sponsors and partners may post a brief, non-confidential expression of interest in the Ideas discussion category, identifying the proposed area of support. Do not post personal financial information, unpublished contractual terms or sensitive technical details. Detailed proposals should be considered through a mutually agreed non-public communication channel.
+After public launch, prospective sponsors and partners may contact the [Founder on LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) for initial non-confidential professional enquiries or post a brief, non-confidential expression of interest in the Ideas discussion category, identifying the proposed area of support. See [CONTACT.md](CONTACT.md). LinkedIn is not a designated confidential reporting service. Do not transmit personal financial information, unpublished contractual terms or sensitive technical details through public discussions or unsolicited messages. Detailed proposals should be considered through a mutually agreed appropriate non-public communication channel.
 
 Each sponsorship or partnership requires separate human approval, rights and conflict-of-interest review, and appropriate written terms addressing the parties, scope, financial or in-kind support, recognition, independence, confidentiality, intellectual property and any applicable legal, tax or accounting obligations. The initiative reserves the ability to decline support incompatible with its mission.
 
-This invitation expresses openness to sponsorship; it does not announce an existing sponsor, activate a payment facility, establish a legal entity, or promise tax deductibility, publication or commercial benefit. A sponsorship contact and payment arrangements, if adopted, must be confirmed before soliciting or accepting funds. Formal research submissions and community participation remain separate from sponsorship decisions.
+This invitation expresses openness to sponsorship; it does not announce an existing sponsor, activate a payment facility, establish a legal entity, or promise tax deductibility, publication or commercial benefit. The initial professional contact route is designated in [CONTACT.md](CONTACT.md); its accessibility remains to be verified. Payment arrangements and applicable legal and contractual requirements must be resolved before soliciting or accepting funds. Formal research submissions and community participation remain separate from sponsorship decisions.
 
 ## 8. Repository changes and file naming
 
@@ -182,7 +183,13 @@ Correct material errors through traceable revisions with reasons and dates. Reco
 
 Submit only material you are authorised to share. Identify third-party content, applicable licences, restrictions and required notices. Do not upload unpublished research, personal data, private correspondence, credentials, confidential information or proprietary methods without appropriate permission and clearance. Do not test systems without authorisation or disclose actionable sensitive vulnerabilities in public discussions.
 
-This guide does not establish a copyright licence, patent grant, assignment or contributor agreement. The applicable platform terms remain in effect. Before accepting external file contributions, the initiative must publish clear applicable contribution and licensing terms consistent with the Intellectual Property Policy. If rights are uncertain, seek clarification before submitting protected content.
+**Selective Openness · Rights Reserved by Default · Publication-Specific Licensing**
+
+The founding licensing direction approved on 4 December 2026 is recorded in [LICENSING.md](LICENSING.md) and reflected in the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md). Public reading, lawful citation, scientific dialogue and education are encouraged. Unless expressly stated otherwise, applicable rights remain reserved by their respective rights holders, subject to applicable law, statutory exceptions, existing licences and GitHub's applicable Terms of Service. No general open-source or Creative Commons licence has been granted. A public repository's platform permissions, including viewing and forking, are unaffected by this default (GitHub, 2026, secs. D.5–D.6).
+
+Contributors retain their applicable rights; participation does not automatically transfer copyright or patent ownership to the initiative. For proposed incorporation of protected material into a Chronicle, educational resource, dataset or software artifact, identify the rights holder, applicable licence or express permission, relevant restrictions and third-party material. Do not assume that posting a comment or receiving sponsorship authorises republication or relicensing outside the applicable permissions. Any separate licence grant requires the relevant rights holder's authority and approval for its specific scope.
+
+This guide does not establish a copyright licence, patent grant, assignment or contributor agreement. Before accepting external file contributions, the initiative must publish clear applicable contribution terms and obtain necessary rights clearance, consistent with the approved licensing direction and qualified legal review. If rights are uncertain, seek clarification before submitting protected content.
 
 AI assistance may support scientific inquiry, but the human contributor is responsible for checking facts, mathematical reasoning, code, sources and limitations. Disclose material AI assistance in formal research, including its purpose and the extent of human verification. AI-generated claims and agreement among multiple models do not establish independent human validation. Never submit unverified generated citations or claim that unexecuted tests were performed.
 
@@ -197,8 +204,9 @@ AI assistance may support scientific inquiry, but the human contributor is respo
 - [ ] I have respected attribution, confidentiality, privacy and applicable rights.
 - [ ] I have checked that all content, attachments and links are suitable for public disclosure, and understand that deletion may not remove copies retained elsewhere.
 - [ ] Any proposed file changes follow the naming convention and applicable submission terms.
+- [ ] For protected material proposed for incorporation into an artifact, I have identified the applicable rights holder, licence or permission, restrictions and third-party content.
 
-This checklist is a practical aid, not a contract or a guarantee of response, review or acceptance. The confidential reporting channel and licensing arrangements remain outstanding launch requirements. Sponsorship contact, payment and contractual arrangements must be established before accepting funds. Do not use a public comment as a substitute for a confidential report. The Founder and responsible human maintainers retain publication responsibility; scientific conclusions remain open to evidence-based challenge.
+This checklist is a practical aid, not a contract or a guarantee of response, review or acceptance. The Selective Openness licensing direction is approved. Qualified legal review, artifact-specific clearance, external submission terms, confidential reporting arrangements and formal public-release approval remain outstanding as applicable. The designated LinkedIn contact route must be verified; payment and contractual arrangements must be established before accepting funds. Do not use a public comment as a substitute for a confidential report. The Founder and responsible human maintainers retain publication responsibility; scientific conclusions remain open to evidence-based challenge.
 
 ## References (APA 7)
 
@@ -211,4 +219,5 @@ GitHub. (n.d.-b). *Removing sensitive data from a repository*. GitHub Docs. Retr
 GitHub. (n.d.-c). *Setting guidelines for repository contributors*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors
 
 GitHub. (2026, April 27). *GitHub Terms of Service*. GitHub Docs. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
 
