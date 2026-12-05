@@ -5,8 +5,10 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Date:** 4 December 2026  
-**Version:** 1.0 (proposed founding policy; subject to Founder approval)  
-**Research authority:** Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher, Founder  
+**Version:** 1.1 (post-launch revision for Founder approval)  
+**Revision date:** 5 December 2026 — public-release status and publication safeguards reconciled.  
+**Status:** The repository became public on 5 December 2026. This revision records that event without certifying fulfilment of the original pre-launch safeguards, qualified legal clearance or artifact-specific publication rights.  
+**Research authority:** Dr. Ludmila Morozova-Buss, Mathematician · Independent Postdoctoral Researcher · Founder  
 **Preparation disclosure:** AI-assisted drafting for human review.
 
 [Founding charter](README.md) · [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue)
@@ -19,7 +21,7 @@ The initiative draws on established research integrity principles as a reference
 
 Episteme concerns the validity and limits of knowledge; Techne concerns demonstrable capability; Phronesis concerns responsible decisions under uncertainty. Together they guide the questions asked of a contribution, not a numerical scoring system.
 
-This policy does not adopt a licence, grant additional reuse rights, establish a contribution contract or authorize disclosure of private research. Separate legal and community policies are required before public launch.
+This policy does not adopt a licence, grant additional reuse rights, establish a contribution contract or authorize disclosure of private research. Separate legal and community policies are documented in the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md), [Licensing and Reuse Policy](LICENSING.md) and [Code of Conduct](CODE_OF_CONDUCT.md). Selective Openness was approved on 4 December 2026; remaining approvals and qualified legal review retain their stated status.
 
 ## 2. Research priorities
 
@@ -88,7 +90,7 @@ Credit human intellectual contributions accurately and with the agreement of the
 
 Formal research contributions require APA 7 references and matching in-text citations. Verify the existence, authorship, date, version and relevance of cited material against primary sources wherever feasible. Label sources that could not be retrieved or independently checked; do not reconstruct missing text or invent references.
 
-Disclose material AI assistance, its role and limitations. Where useful, identify the provider, model/version if known, and date. AI tools may support research, editing and critical examination but do not assume authorship, scientific accountability or publication authority. Separate AI-generated propositions from verified source material and independently observed results.
+Human–AI collaboration is a defining characteristic of this initiative. Disclose material AI assistance, its role and limitations. Provide further information about tools, versions and dates where necessary for evaluating or reproducing a specific published result, subject to applicable disclosure obligations. Do not disclose proprietary internal methodologies, protected research or confidential architecture. Where these boundaries limit verification, state the limitation and narrow the associated claim rather than imply full reproducibility. AI tools may support research, editing and critical examination but do not assume authorship, scientific accountability or publication authority. Separate AI-generated propositions from verified source material and independently observed results.
 
 Ordinary reader questions and conversational comments do not require a formal bibliography; evidence is encouraged for substantial scientific assertions.
 
@@ -111,11 +113,11 @@ The Founder or designated human maintainer approves publication. AI assistance a
 
 ## 9. Chronicles and their corresponding discussions
 
-Each approved Chronicle should have a stable, readable Markdown record and a corresponding thread in the Chronicles discussion category. The recommended prospective convention is `CHRONICLES/Chronicle-001-Short-Title.md`, with the publication date recorded inside the document. Do not create empty folders solely to reserve names.
+Each approved Chronicle should have a stable, readable Markdown record and a corresponding thread in the Chronicles discussion category. Use the subject-first naming convention in [CONTRIBUTING.md](CONTRIBUTING.md), for example `CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md`, with the Chronicle identifier and publication date recorded inside the document. Do not create empty folders solely to reserve names.
 
 Each record should contain its title, author or attribution, publication date, version or revision date, publication type, review status, references and a link to its discussion. Each discussion should link back to its versioned publication. A practical sequence is to commit the reviewed document, create its discussion with the document link, and add the reciprocal discussion link in a subsequent commit.
 
-Maintain editorial responsibility for Chronicle threads while allowing eligible community members to comment and reply. Scientific Dialogue is available for community-initiated discussions. Public participation depends on public repository visibility and applicable platform and community restrictions.
+Maintain editorial responsibility for Chronicle threads while allowing eligible community members to comment and reply. Scientific Dialogue is available for community-initiated discussions. The repository is now public; participation remains subject to applicable platform and community restrictions. Public readability does not establish that all external participation permissions have been tested. External file contributions are not solicited until applicable submission terms and permissions are approved.
 
 Constructive criticism should be considered on its scientific merits. A reader comment is not an accepted research finding until the relevant evidence is evaluated.
 
@@ -123,17 +125,17 @@ Constructive criticism should be considered on its scientific merits. A reader c
 
 Correct factual and technical errors transparently. Material corrections identify the affected claim, the evidence prompting revision, the date and the implications for earlier conclusions. Retain appropriate version history without retaining unlawful, confidential or harmful material.
 
-Where a finding cannot be supported, qualify, withdraw or supersede it rather than silently erasing its scientific history. Distinguish unresolved scientific disagreement from misconduct or platform moderation. Community conduct and moderation decisions will be addressed by a separate policy.
+Where a finding cannot be supported, qualify, withdraw or supersede it rather than silently erasing its scientific history. Distinguish unresolved scientific disagreement from misconduct or platform moderation. Community conduct and moderation decisions are addressed in the [Code of Conduct](CODE_OF_CONDUCT.md), subject to its stated approval and implementation status.
 
 Research should be revisited as standards, assumptions or relevant evidence change. The objective is continuing improvement, not defending a particular conclusion.
 
 ## 11. Publication readiness and limits
 
-Before public launch, confirm that repository files, complete Git history, discussions and attachments contain only publication-cleared material. Review category links and permissions, agree appropriate legal and contribution terms, and document outstanding scientific limitations.
+The original pre-launch requirement was to confirm that repository files, complete Git history, discussions and attachments contained only publication-cleared material. The repository became public on 5 December 2026; public visibility does not establish fulfilment of this requirement. Complete outstanding disclosure and artifact-specific publication rights checks promptly, obtain qualified legal review, verify category links and external participation permissions, and resolve outstanding confidential community reporting arrangements. Document scientific limitations and remaining approvals. Restrict or withdraw affected material where clearance cannot be established; a later visibility change cannot guarantee removal of copies retained by others. See [CONTACT.md](CONTACT.md), [SECURITY.md](SECURITY.md) and [LICENSING.md](LICENSING.md). Do not expand publication scope or accept external file contributions before the applicable safeguards and approvals are in place.
 
 No security certification, production-readiness guarantee, institutional endorsement or claim of unconditional cryptographic security follows from publication. Human-participant studies or access to non-public data require appropriate ethics, legal and institutional review before such work begins.
 
-This policy is a proposed first version. Changes should be recorded with a reason and date. Its adoption and any subsequent amendments remain human decisions.
+This is a post-launch revision of the founding policy proposal dated 4 December 2026. Publication of this revision does not certify outstanding approval or clearance. Changes should be recorded with a reason and date. Its adoption and any subsequent amendments remain human decisions.
 
 ## References (APA 7)
 
@@ -144,3 +146,4 @@ National Academies of Sciences, Engineering, and Medicine. (2019). *Reproducibil
 National Institute of Standards and Technology. (2024). *Module-lattice-based key-encapsulation mechanism standard* (FIPS 203). https://doi.org/10.6028/NIST.FIPS.203
 
 ---
+
