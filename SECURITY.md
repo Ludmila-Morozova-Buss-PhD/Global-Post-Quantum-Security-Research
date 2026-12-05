@@ -5,8 +5,8 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founding policy proposal: 4 December 2026  
-Version: 1.1, revised founding proposal for Founder approval  
-Revision date: 4 December 2026 — public disclosure and individual responsibility clarified  
+Version: 1.2, post-launch revision for Founder approval  
+Revision date: 5 December 2026 — public-release status and observed security settings reconciled  
 Scope: this initiative's repository, research artifacts, publications and associated community activities.
 
 ## 1. Purpose
@@ -55,22 +55,22 @@ No production-supported software version or security maintenance period is decla
 | Scientific hypothesis, alternative interpretation or theoretical counterargument without sensitive details | [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) |
 | Non-sensitive criticism or correction of a Chronicle | Its corresponding [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) discussion |
 | Non-sensitive bug, documentation error or reproducible defect | Issues, subject to applicable submission terms |
-| Undisclosed vulnerability in an initiative artifact | Private vulnerability reporting, once available and enabled |
+| Undisclosed vulnerability in an initiative artifact | [Private vulnerability reporting](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories), enabled; see Section 4 |
 | Suspected exposure of credentials, private data or confidential research | A verified non-public reporting channel; do not reproduce the exposed material in public |
-| Harassment, threats, privacy concerns or other sensitive community matters | The designated confidential community reporting channel, once established; GitHub's abuse reporting mechanisms where appropriate |
+| Harassment, threats, privacy concerns or other sensitive community matters | GitHub's abuse reporting mechanisms where appropriate; a separate verified confidential community reporting route remains outstanding |
 | Third-party vulnerability | The affected third party's official security contact or appropriate disclosure coordinator |
 
 If a scientific finding also exposes a concrete, undisclosed vulnerability, use a confidential route first for the sensitive details. The scientific question may subsequently be discussed in an appropriately reviewed form. Do not use a security classification to suppress legitimate scientific disagreement.
 
 ## 4. Private vulnerability reporting
 
-**Preparation status:** this repository is temporarily private. The public private-vulnerability-reporting feature and the separate confidential community contact have not yet been confirmed operational. This policy does not claim that a report can already be submitted through them.
+**Public-release status (5 December 2026):** this repository is public. Private vulnerability reporting is enabled, as confirmed in the repository owner’s settings. External submission functionality and notification delivery have not yet been tested. A separate verified confidential community reporting route remains outstanding.
 
-GitHub permits owners and administrators of public repositories to enable private vulnerability reporting (GitHub, n.d.-c). Once this repository is public and the feature is enabled, use the repository's [Security advisories page](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories) and select **Report a vulnerability**, if displayed. The resulting report is handled through GitHub's restricted reporting workflow rather than a public Issue (GitHub, n.d.-d).
+GitHub permits owners and administrators of public repositories to enable private vulnerability reporting (GitHub, n.d.-c). For suspected vulnerabilities affecting initiative artifacts, use the repository's [Security advisories page](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories) and select **Report a vulnerability**, if displayed. The resulting report is handled through GitHub's restricted reporting workflow rather than a public Issue (GitHub, n.d.-d).
 
 If the reporting option is absent, do not post the vulnerability details publicly. Request a preferred security contact using a non-sensitive message, if an appropriate contact route is available. If no suitable project route is available, consider an appropriate independent vulnerability disclosure coordinator for assistance. Do not send sensitive material to an unverified recipient.
 
-The initiative must establish a separate confidential reporting contact for sensitive community and privacy concerns before public launch. GitHub's private vulnerability reporting is intended for vulnerabilities; it is not a general confidential complaints mailbox. GitHub also provides mechanisms for reporting abuse or spam to the platform (GitHub, n.d.-f).
+The previously stated pre-launch requirement for a separate verified confidential reporting contact for sensitive community and privacy concerns was not fulfilled at public release and remains outstanding. For such concerns, use applicable platform reporting routes or request an appropriate route through a non-sensitive initial professional enquiry as described in [CONTACT.md](CONTACT.md). Do not transmit sensitive details until an appropriate route has been verified. GitHub's private vulnerability reporting is intended for vulnerabilities; it is not a general confidential complaints mailbox. GitHub also provides mechanisms for reporting abuse or spam to the platform (GitHub, n.d.-f).
 
 Do not include credentials, personal information, unpublished third-party research or sensitive technical details in public Issues, Discussions, pull requests, commit messages or attachments.
 
@@ -113,7 +113,7 @@ Unknown unknowns remain a fundamental limitation of security research. A report,
 
 ## 8. Protection of research and information
 
-Maintain appropriate access controls, strong authentication, least privilege and secure handling of credentials. Review account access, dependencies and applicable security features proportionately to the repository's content and risk. Keep confidential research and proprietary methods outside the intended public repository and its entire Git history.
+Maintain appropriate access controls, strong authentication, least privilege and secure handling of credentials. Review account access, dependencies and applicable security features proportionately to the repository's content and risk. Keep confidential research and proprietary methods outside the public repository and its entire Git history.
 
 Use restricted records for sensitive reports, limit access to those with a legitimate need, and establish appropriate retention and deletion arrangements. Do not promise absolute confidentiality or anonymity beyond the capabilities of the applicable channels and legal obligations. Public records should describe outcomes without unnecessarily revealing sensitive evidence, identities or private correspondence.
 
@@ -121,15 +121,31 @@ Maintain versioned evidence, traceable corrections and appropriate integrity che
 
 AI assistance does not confer authority to approve disclosures, validate a vulnerability or make security decisions. Human maintainers remain responsible for review, disclosure and corrective action. Do not transmit confidential reports or protected data to external AI services without appropriate authorization and safeguards.
 
-## 9. Public-launch and maintenance requirements
+## 9. Public-release status and maintenance requirements
 
-Before public launch, approve this policy and identify a responsible human contact, a verified confidential reporting route for sensitive community matters, and an interim security reporting route available at launch. Review the intended public content, complete Git history, discussions and attachments for secrets, sensitive material and publication rights. Confirm the security settings, account access, report-handling responsibilities and notification arrangements.
+The repository became public on 5 December 2026. A review of the supplied repository snapshot and textual commit patches was performed before release; it was not exhaustive and does not establish legal clearance or the absence of all sensitive information. The previously stated pre-launch safeguards are not deemed fulfilled merely because publication has occurred. Founder approval of this revision, applicable legal and rights clearance, confidential community reporting arrangements, and notification and report-handling verification remain outstanding. Review discussions, attachments, historical material, account access and applicable protections for any remaining risks.
 
-Because GitHub's private vulnerability reporting applies to public repositories, enable and verify that feature immediately when the repository becomes public. Confirm the Security advisories page and reporting option, and test appropriate notification and access arrangements without submitting fabricated vulnerability claims. Update this policy with the confirmed routes and operational status. If the feature is unavailable, maintain an appropriately verified alternative before soliciting vulnerability reports.
+The following configuration was observed in the repository owner’s settings on 5 December 2026. These observations record enabled controls, not evidence of comprehensive security or successful end-to-end testing.
+
+| Control | Observed status |
+| --- | --- |
+| Private vulnerability reporting | Enabled |
+| Dependency graph | Enabled |
+| Dependabot alerts | Enabled |
+| Malware alerts | Enabled |
+| Secret Protection | Enabled |
+| Push protection | Enabled |
+| GitHub Actions | Disabled |
+| Code scanning through GitHub Actions | Unavailable while Actions is disabled |
+| AI Scan options | Disabled |
+| Dependabot automatic security and grouped updates | Disabled |
+| Agentic autofix | Disabled |
+
+Confirm the Security advisories page and reporting option from an appropriate external account, and verify notification and access arrangements without submitting fabricated vulnerability claims. Recheck repository protection rules following the visibility change. If the reporting feature is unavailable to a reporter, follow the fallback in Section 4. Do not solicit sensitive submissions through unverified routes. Secret scanning and push protection cover supported patterns and cannot guarantee detection of every secret. Historical personal email metadata is not removed by these controls.
 
 The filename `SECURITY.md` follows GitHub's recognized security-policy convention (GitHub, n.d.-a). Revisit this policy when the repository begins to publish maintained software, expands its activities, or changes reporting arrangements. Record revisions and approval dates. Do not represent an unimplemented control as operational.
 
-No licence, public launch, external contribution agreement, security certification or payment arrangement is authorized merely by committing this founding proposal.
+This revision records the public release and observed configuration without retroactively certifying that pre-launch requirements were satisfied. No additional licence, external contribution agreement, security certification or payment arrangement is authorized merely by committing this revision.
 
 ## References (APA 7)
 
@@ -146,4 +162,5 @@ GitHub. (n.d.-e). *Removing sensitive data from a repository*. GitHub Docs. Retr
 GitHub. (n.d.-f). *Reporting abuse or spam*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam
 
 GitHub. (2026, April 27). *GitHub Terms of Service*. GitHub Docs. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
 
