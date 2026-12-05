@@ -17,7 +17,7 @@ Founding charter updated 5 December 2026. Selective Openness is approved as the 
 
 **Human–AI collaboration in the pursuit of scientific discovery.**
 
-We invite people to participate in the discovery of knowledge that may not yet exist. Scientific direction, intellectual leadership and publication responsibility remain with the Founder. Proprietary internal methodologies remain outside the scope of public disclosure.
+We invite people to participate in the discovery of knowledge that may not yet exist. Scientific direction, intellectual leadership and publication responsibility remain with the Founder. Proprietary internal methodologies remain outside the scope of public disclosure. The author-controlled [Scientific and Educational Resources](#scientific-and-educational-resources) below have separate participation boundaries.
 
 [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) · [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) · [Founding announcement](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)
 
@@ -31,6 +31,7 @@ This founding release is not a production software release, security certificati
 
 | Explore | Access |
 | --- | --- |
+| Scientific and educational resources | [Quantum Glossary](QUANTUM-GLOSSARY.md) · [Quantum Research Bibliography](QUANTUM-RESEARCH-BIBLIOGRAPHY.md) |
 | First scientific Chronicle | [When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md) |
 | First executable research demonstrator | [Continuous Cryptographic Evidence Assurance](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md) |
 | Examine the research methods and results | [Research protocol](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESEARCH-PROTOCOL.md) · [Experimental results](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESULTS.json) |
@@ -49,6 +50,27 @@ We strongly discourage the public disclosure of highly sensitive or confidential
 Every participant is responsible for determining whether they have the rights, authority and clearance to publish their contribution, including employer, contractual, privacy, patent and security obligations. The initiative does not undertake to pre-screen every submission. To the extent permitted by applicable law, the initiative and its maintainers do not assume responsibility for the consequences of a participant's voluntary, inadvertent, negligent or unauthorised disclosure merely because it was submitted here. Mandatory legal obligations remain unaffected.
 
 Publicly disclosed information may be copied, downloaded or retained outside our control. Editing or deletion cannot guarantee its complete removal. Do not send sensitive information through LinkedIn or any unverified channel. See our [Security Policy](SECURITY.md), [Contributor Guidelines](CONTRIBUTING.md) and [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md).
+
+## Scientific and Educational Resources
+
+Two independent scholarly resources by **Ludmila Talyar, Ph.D.** are made publicly accessible as works in development, in preparation for a forthcoming book.
+
+Mathematician · Independent Postdoctoral Researcher  
+**Mathematics · Research Methods · Philosophy · Quantum Physics**  
+Ph.D. in Technology · M.S. in Research Methods, Capitol Technology University
+
+| Resource | Purpose | Status |
+| --- | --- | --- |
+| [Quantum Glossary](QUANTUM-GLOSSARY.md) | Selected scientific definitions, historical provenance, open research questions and original author-defined concepts associated with the Talyar Framework. Established knowledge is distinguished from proposed concepts and hypotheses. | In Development |
+| [Quantum Research Bibliography](QUANTUM-RESEARCH-BIBLIOGRAPHY.md) | An alphabetically organized collection of selected scientific and philosophical publications supporting independent research. Bibliographic verification and completion of APA 7 references remain ongoing. | In Development |
+
+### Publication and participation policy
+
+These resources are made publicly accessible for scientific and educational purposes. At their current stage of development, they are not open to public consultation, collaborative editing or external contributions. Scientific and editorial responsibility remains exclusively with the author.
+
+This resource-specific policy does not alter the wider initiative's invitation to responsible scientific dialogue. Neither resource is presented as a completed or independently validated scholarly work. The forthcoming book's title, chapter titles, manuscript structure and undisclosed research remain private. Public access does not constitute an additional licence or an invitation to reuse material beyond applicable rights and permissions.
+
+© 2026 Ludmila Morozova-Buss, Ph.D. All rights reserved. Rights in cited third-party works remain with their respective rights holders.
 
 ## Our purpose
 
@@ -271,6 +293,8 @@ Research publications and educational examples do not constitute security certif
 | [README.md](README.md) | Founding charter, scientific mission and navigation |
 | [VERSION-DECLARATION.md](VERSION-DECLARATION.md) | Authoritative public release declaration |
 | [CITATION.cff](CITATION.cff) | Academic citation metadata and preferred Chronicle citation |
+| [QUANTUM-GLOSSARY.md](QUANTUM-GLOSSARY.md) | Author-controlled scientific and educational resource in development |
+| [QUANTUM-RESEARCH-BIBLIOGRAPHY.md](QUANTUM-RESEARCH-BIBLIOGRAPHY.md) | Author-controlled working bibliography; verification ongoing |
 | [RESEARCH-AND-PUBLICATION-POLICY.md](RESEARCH-AND-PUBLICATION-POLICY.md) | Research integrity, evidence, publication and corrections |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community participation and transparent moderation |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Scientific contributions, vendors, sponsorship and submission requirements |
@@ -302,6 +326,8 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 - The Founder enabled private vulnerability reporting, Secret Protection and push protection. The dependency graph, Dependabot alerts and malware alerts are enabled. These configuration observations do not constitute a comprehensive security audit; external report submission, notification delivery and post-release protection settings still require verification.
 - Scientific Dialogue welcomes non-confidential questions, evidence and constructive criticism subject to applicable rules and permissions. External file contributions are not solicited; sponsorship and payment mechanisms are not activated.
 - The 5 December post-launch consolidation updated the eight foundational documents, Chronicle 01 and its corresponding citation metadata (`CITATION.cff`). A comparison of the supplied repository snapshots confirmed that all nine demonstrator files remain byte-for-byte unchanged and that all eight recorded SHA-256 checksums match. This snapshot verification does not establish independent scientific validation, legal clearance or live security verification.
+
+- Two author-controlled scientific and educational resources, the [Quantum Glossary](QUANTUM-GLOSSARY.md) and [Quantum Research Bibliography](QUANTUM-RESEARCH-BIBLIOGRAPHY.md), were added as works in development. Their separate participation policy preserves the author's exclusive scientific and editorial authority. Their addition does not constitute a new initiative-level release.
 
 ### Outstanding safeguards and post-launch consolidation
 
