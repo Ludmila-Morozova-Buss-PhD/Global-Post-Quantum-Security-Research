@@ -2,8 +2,9 @@
 
 **Independent · Institution-neutral · Open to scientific dialogue**
 
-Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher.  
-Founding charter, version 1.5 | Updated 4 December 2026 | Prepared for Founder approval; Selective Openness approved as the licensing direction.
+Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Mathematician and Independent Postdoctoral Researcher.  
+Public launch: 5 December 2026 (France).  
+Founding charter, version 1.6 | Updated 5 December 2026 | Public founding release; Selective Openness approved as the licensing direction. Remaining policy and artifact-specific approvals and qualified legal review are not claimed complete.
 
 **Open to international collaboration, industry participation, partnerships and sponsorship.**
 
@@ -12,6 +13,10 @@ Founding charter, version 1.5 | Updated 4 December 2026 | Prepared for Founder a
 **Learn from the past. Distinguish evidence from hype. Recognise and encourage human talent. Build the future responsibly.**
 
 **We do not seek followers. We seek contributors to knowledge.**
+
+**Human–AI collaboration in the pursuit of scientific discovery.**
+
+We invite people to participate in the discovery of knowledge that may not yet exist. Scientific direction, intellectual leadership and publication responsibility remain with the Founder. Proprietary internal methodologies remain outside the scope of public disclosure.
 
 [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) · [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) · [Founding announcement](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)
 
@@ -74,7 +79,7 @@ These are voluntary forms of participation, not appointments, credentials, affil
 
 **A first question for our international scientific community:** What evidence would enable an organisation to establish that its cryptographic security decisions remain justified as standards, implementations, assumptions and threats change? Where do existing methods already address this question, and where might additional scientific research be useful?
 
-We welcome answers, counterarguments and questions in [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) and responses to [Chronicle 01](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) once public participation is authorised. Start with one contribution that is safe and authorised to share. Formal scientific submissions require complete APA 7 references and matching in-text citations. Original propositions should be identified as hypotheses or provisional research propositions; factual claims should be supported by traceable evidence. Contributions may show that our proposed research direction is unnecessary or needs revision. This is a valuable scientific outcome, not a failure of participation.
+We welcome answers, counterarguments and questions in [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) and responses to [Chronicle 01](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) subject to platform permissions and the applicable participation rules. Start with one contribution that is safe and authorised to share. Formal scientific submissions require complete APA 7 references and matching in-text citations. Original propositions should be identified as hypotheses or provisional research propositions; factual claims should be supported by traceable evidence. Contributions may show that our proposed research direction is unnecessary or needs revision. This is a valuable scientific outcome, not a failure of participation.
 
 **Think before you publish. If in doubt, do not disclose.** No proprietary methods, sensitive research, client information or security-critical details are required for participation. Our [Contributor Guidelines](CONTRIBUTING.md), [Licensing and Reuse Policy](LICENSING.md) and [Security Policy](SECURITY.md) apply. Prospective partnerships and sponsorship are handled separately through [CONTACT.md](CONTACT.md). We invite scientific exchange, not disclosure of intellectual property or acquisition of commercial endorsements.
 
@@ -92,7 +97,7 @@ Chronicle 01 sets this catalyst within selected international developments throu
 
 Chronicles are the editorial and scientific voice of this initiative. They will document scientific discoveries, research developments, critical investigations, open questions, educational explanations and interdisciplinary perspectives shaping the post-quantum world.
 
-The Chronicles category uses the Announcement discussion format. Maintainers and administrators create new threads; readers with access may comment and reply (GitHub, n.d.). Once the repository is public, GitHub members may participate subject to platform and community rules. The lock associated with this category denotes restrictions on initiating threads, not a prohibition on reader comments.
+The Chronicles category uses the Announcement discussion format. Maintainers and administrators create new threads; readers with access may comment and reply (GitHub, n.d.). The repository is public; GitHub members may participate subject to platform permissions and community rules. The lock associated with this category denotes restrictions on initiating threads, not a prohibition on reader comments.
 
 **[Start or join a Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue).**
 
@@ -120,7 +125,7 @@ Every future Chronicle should record the publication and revision dates, evidenc
 
 ## First executable research demonstrator
 
-**[Continuous Cryptographic Evidence Assurance — v0.1.0](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md)** | Prepared 4 December 2026 | Candidate for Founder review; not approved for public release.
+**[Continuous Cryptographic Evidence Assurance — v0.1.0](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md)** | Prepared 4 December 2026 | Publicly visible experimental candidate since 5 December 2026; artifact-specific rights and formal approval remain outstanding.
 
 Our first demonstrator translates Chronicle 01's H1 into a bounded, executable educational experiment: when a recorded change occurs, which existing evidence requires reassessment? It uses fictional claims, evidence and dependencies, not actual cryptographic implementations or sensitive enterprise data. It preserves historical evidence and distinguishes REVIEW, HOLD and NO TRIGGER; none of these outputs certifies security (Global Post-Quantum Security Research, 2026).
 
@@ -134,9 +139,9 @@ All 14 automated tests passed in the documented CPython 3.13.5 environment. Repe
 
 **Explore the experiment:** [instructions and limitations](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md), [research protocol](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESEARCH-PROTOCOL.md), [synthetic scenarios](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/SCENARIOS.json), [reference judgments](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/REFERENCE-JUDGMENTS.json), [results](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESULTS.json), and [execution record](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RUN-RECORD.md). The source code, tests and integrity manifest are preserved in the same directory.
 
-**Contribute to knowledge.** Once participation is authorised and artifact-specific permissions are cleared, researchers and industry practitioners may propose a publicly shareable counterexample, challenge a reference judgment, identify a credible existing method or suggest an independently designed scenario. No coding is necessary to contribute a meaningful scientific question. Formal scientific submissions require APA 7 references and matching in-text citations. Negative findings and evidence against H1 are welcome. Use the existing [Chronicle 01 discussion](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) for dialogue; do not disclose sensitive information.
+**Contribute to knowledge.** Researchers and industry practitioners may, through public scientific dialogue and without submitting external files or material requiring additional permissions, propose a publicly shareable counterexample, challenge a reference judgment, identify a credible existing method or suggest an independently designed scenario. No coding is necessary to contribute a meaningful scientific question. Formal scientific submissions require APA 7 references and matching in-text citations. Negative findings and evidence against H1 are welcome. Use the existing [Chronicle 01 discussion](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) for dialogue; do not disclose sensitive information.
 
-The nine demonstrator files are preserved as a single experimental baseline. Independent replication, comparative investigation, rights clearance for external reproduction and contributions, and public-release authorisation remain outstanding. No additional licence is granted by this README.
+The nine demonstrator files are preserved as a single experimental baseline. Independent replication, comparative investigation, artifact-specific approval and rights clearance for external reproduction and contributions remain outstanding. Public visibility does not establish those approvals. No additional licence is granted by this README.
 
 ## Intellectual foundations
 
@@ -246,9 +251,9 @@ For initial non-confidential professional enquiries, contact the [Founder throug
 
 This initiative is institution-neutral. References to governmental agencies, universities, standards organisations or technology providers do not imply their participation, approval or endorsement.
 
-Public access is intended for this repository. Only material cleared for publication should be placed here, including in commit history and discussions. Separate private research archives, confidential methods and unpublished third-party material are outside its publication scope.
+This repository has been publicly accessible since 5 December 2026. Only material cleared for publication should be placed here, including in commit history and discussions. Separate private research archives, confidential methods and unpublished third-party material are outside its publication scope.
 
-Public visibility and open-source licensing are distinct. On 4 December 2026, the Founder approved **Selective Openness · Rights Reserved by Default · Publication-Specific Licensing** as the founding licensing direction, recorded in the [Licensing and Reuse Policy](LICENSING.md). Applicable rights remain reserved by their respective rights holders unless expressly stated otherwise, subject to statutory exceptions, existing licences and applicable platform terms. Approved individual publications, educational resources, software and datasets may receive specific licences following rights clearance. No repository-wide open-source or Creative Commons licence or external contribution agreement has been adopted; this README grants no additional licence. Community participation does not automatically transfer intellectual property ownership. Qualified legal review, artifact-specific clearance and public-release authorisation remain outstanding. See the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md). Do not submit confidential material or material you are not authorised to share.
+Public visibility and open-source licensing are distinct. On 4 December 2026, the Founder approved **Selective Openness · Rights Reserved by Default · Publication-Specific Licensing** as the founding licensing direction, recorded in the [Licensing and Reuse Policy](LICENSING.md). Applicable rights remain reserved by their respective rights holders unless expressly stated otherwise, subject to statutory exceptions, existing licences and applicable platform terms. Approved individual publications, educational resources, software and datasets may receive specific licences following rights clearance. No repository-wide open-source or Creative Commons licence or external contribution agreement has been adopted; this README grants no additional licence. Community participation does not automatically transfer intellectual property ownership. Qualified legal review and artifact-specific clearance remain outstanding. The public release decision does not establish legal clearance or waive applicable obligations. See the [Intellectual Property Policy](INTELLECTUAL-PROPERTY-POLICY.md). Do not submit confidential material or material you are not authorised to share.
 
 Research publications and educational examples do not constitute security certification, production deployment instructions, or individual legal or regulatory advice. No claim is made that this initiative, its repository or any algorithm is unconditionally secure.
 
@@ -283,19 +288,25 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 
 - Continuous Cryptographic Evidence Assurance v0.1.0 is committed as a nine-file experimental baseline. Its synthetic results, failure cases and execution record are preserved. External reproduction rights and independent scientific examination are outstanding.
 
-### Before public launch
+### Public founding release: 5 December 2026
 
-- Confirm approval of the publication, remaining policies and artifact-specific rights arrangements; obtain qualified legal review. The founding licensing direction is already approved.
-- Reconcile the complete repository and Git history, Discussions and attachments for consistency, disclosure risk, rights clearance and accurate references. Verify navigation links and community permissions.
-- Confirm LinkedIn messaging accessibility and establish a verified confidential route for sensitive community and privacy concerns, together with a verified interim security reporting route before launch. Private vulnerability reporting is to be enabled and verified at public launch; do not publish sensitive reports or send them through unverified channels.
-- Confirm that both pinned founding announcements and the public disclosure warning remain visible to the intended community after public release.
-- Record the Founder’s explicit release decision. Public launch is not authorised by this draft alone. The repository is being prepared privately; only this separate initiative is intended for public access. No confidential research archive or proprietary methodology is to be imported.
+- The Founder changed the repository visibility to public. Public access to the repository and founding Discussions was confirmed. This is a founding scientific release, not a declaration that all pre-launch safeguards were satisfied.
+- The Founder enabled private vulnerability reporting, Secret Protection and push protection. The dependency graph, Dependabot alerts and malware alerts are enabled. These configuration observations do not constitute a comprehensive security audit; external report submission, notification delivery and post-release protection settings still require verification.
+- Scientific Dialogue welcomes non-confidential questions, evidence and constructive criticism subject to applicable rules and permissions. External file contributions are not solicited; sponsorship and payment mechanisms are not activated.
+
+### Outstanding safeguards and post-launch consolidation
+
+- Confirm remaining policy and publication approvals and artifact-specific rights arrangements; obtain qualified legal review. The founding licensing direction is already approved. Review and restrict or withdraw affected material if clearance cannot be established.
+- Continue disclosure and consistency checks, including Discussions, attachments and applicable repository history; verify navigation and authenticated community permissions.
+- Confirm LinkedIn messaging accessibility and establish the separate verified confidential reporting route for sensitive community and privacy concerns. Until then, do not solicit sensitive community reports; use GitHub platform reporting mechanisms where appropriate or request an appropriate route without disclosing sensitive details. LinkedIn is not a confidential reporting service.
+- Verify private vulnerability reporting access and notification arrangements without submitting fabricated reports. Reconcile the remaining documents with the public-release status and record actual approvals and unresolved safeguards.
+- The original pre-launch requirements were not all confirmed before publication. Their outstanding status is retained here; public visibility is not a waiver of these requirements. No confidential research archive or proprietary methodology is to be imported.
 
 ### Emergent strategy for scientific development
 
 Our scientific direction is intentional, but the precise path of development will unfold through research, evidence, practical experience and scientific dialogue. We draw on the distinction between deliberate and emergent strategy (Mintzberg & Waters, 1985): our founding purpose and safeguards remain explicit, while research priorities may develop in response to discoveries, uncertainties, constructive challenges and opportunities for collaboration.
 
-The following are initial development directions, not a fixed sequence, a promise of delivery or a claim of completed scientific validation. The first demonstrator is now established as a private candidate; the remaining directions evolve with the research:
+The following are initial development directions, not a fixed sequence, a promise of delivery or a claim of completed scientific validation. The first demonstrator is now publicly visible as an experimental candidate; the remaining directions evolve with the research:
 
 | Scientific development direction | Intended contribution |
 | --- | --- |
@@ -310,7 +321,7 @@ The following are initial development directions, not a fixed sequence, a promis
 
 New directions may arise, existing priorities may change, and proposed work may be reconsidered when the evidence warrants it. We will document significant changes and their reasons. Formal scientific contributions require APA 7 references and matching in-text citations. Original propositions remain hypotheses until supported by appropriate evidence; independent replication and transparent corrections remain important.
 
-The scientific development directions are not prerequisites for completing all research before public launch. The separate legal, intellectual property, confidentiality, security and release safeguards above remain in force; emergent strategy does not waive them. Conflicts of interest and sponsorship terms must be addressed before the relevant collaborations are undertaken. Public experiments must disclose enough approved material for meaningful scrutiny and reproduction without exposing confidential or proprietary research methods.
+The scientific development directions are not prerequisites for completing all research at the founding stage. The separate legal, intellectual property, confidentiality, security and release safeguards above remain in force; emergent strategy does not waive them. Conflicts of interest and sponsorship terms must be addressed before the relevant collaborations are undertaken. Public experiments must disclose enough approved material for meaningful scrutiny and reproduction without exposing confidential or proprietary research methods.
 
 The first Chronicle and executable demonstrator are starting points, not claims of completed scientific validation. No empty folders or placeholder research results are required. The repository will develop through meaningful, documented additions.
 
@@ -318,7 +329,7 @@ The first Chronicle and executable demonstrator are starting points, not claims 
 
 GitHub. (n.d.). *Managing categories for discussions*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/discussions/managing-discussions-for-your-community/managing-categories-for-discussions
 
-Global Post-Quantum Security Research. (2026, December 4). *Continuous cryptographic evidence assurance* (Version 0.1.0) [Unpublished AI-assisted research software and experimental record]. [Demonstrator](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md).
+Global Post-Quantum Security Research. (2026, December 4). *Continuous cryptographic evidence assurance* (Version 0.1.0) [AI-assisted research software and experimental record; prepared December 4, 2026, publicly visible December 5, 2026]. [Demonstrator](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md).
 
 Mintzberg, H., & Waters, J. A. (1985). Of strategies, deliberate and emergent. *Strategic Management Journal, 6*(3), 257–272. https://doi.org/10.1002/smj.4250060306
 
@@ -345,6 +356,7 @@ Welcome to the dialogue.
 **Dr. Ludmila Morozova-Buss**  
 Independent Postdoctoral Researcher  
 Founder, Global Post-Quantum Security Research
+
 
 
 
