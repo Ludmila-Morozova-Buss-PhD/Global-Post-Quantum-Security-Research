@@ -5,9 +5,9 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Founding policy proposal:** 4 December 2026  
-**Version:** 1.2  
-**Status:** Selective Openness approved as the founding licensing posture on 4 December 2026; this policy revision remains subject to Founder approval and qualified legal review.  
-**Revision date:** 4 December 2026 (Europe/Paris) — reconciled with the approved Selective Openness decision; public disclosure safeguards retained  
+**Version:** 1.3 (post-launch revision for Founder approval)  
+**Status:** Selective Openness approved as the founding licensing posture on 4 December 2026; the repository became public on 5 December 2026 (Europe/Paris). This revision records the public release without certifying fulfilment of the previously stated pre-launch safeguards, artifact-specific rights clearance or qualified legal review.  
+**Revision date:** 5 December 2026 (Europe/Paris) — public-release status reconciled; intellectual property and public disclosure safeguards retained  
 **Scope:** Research publications, Chronicles, discussions, documentation, software, data and contributions associated with this initiative.
 
 ## 1. Purpose
@@ -79,13 +79,13 @@ Discussions are a place for scientific exchange, not a requirement to assign int
 
 Before incorporating substantive third-party text, software, illustrations or datasets into a Chronicle or repository file, verify the legal basis and applicable permissions, obtain specific agreement where needed, and document attribution. Inform contributors of material changes and the intended licence where appropriate. Separate permission to publish a contribution from permission to adapt, translate or commercially redistribute it.
 
-For pull requests, contribution terms must be clear before submission. GitHub's section D.6 generally applies an existing repository licence to added content unless a separate applicable agreement provides otherwise (GitHub, 2026). Any future contributor agreement or sign-off procedure must be reviewed before adoption. Participation does not imply employment, promised compensation, partnership, co-authorship or institutional endorsement.
+For pull requests, contribution terms must be clear before submission. The founding configuration restricted pull request creation to collaborators before public release; its continued enforcement after the visibility change requires verification. External file submissions are not solicited until applicable terms and permissions have been approved. GitHub's section D.6 generally applies an existing repository licence to added content unless a separate applicable agreement provides otherwise (GitHub, 2026). Any future contributor agreement or sign-off procedure must be reviewed before adoption. Participation does not imply employment, promised compensation, partnership, co-authorship or institutional endorsement.
 
 The [Code of Conduct](CODE_OF_CONDUCT.md) governs community behaviour. Scientific disagreement is not a reason to appropriate, misattribute or suppress another person's work. Scientific acceptance, moderation and legal permission remain separate decisions.
 
 ## 6. Platform terms and AI-related considerations
 
-The GitHub Terms of Service examined on 4 December 2026 state an effective date of 27 April 2026. Sections D, E and J should be reviewed against the applicable account agreement before public launch. The platform receives content-related permissions, including specified AI training uses; private repositories have separate access provisions. AI-feature input and output settings have a narrower scope than the general content provisions (GitHub, 2026).
+The GitHub Terms of Service examined on 4 December 2026 state an effective date of 27 April 2026. Review of sections D, E and J against the applicable account agreement was identified as a pre-launch requirement. Completion of that review has not been established; confirm the applicable terms and settings promptly following public release and before expanding participation or publication scope. The platform receives content-related permissions, including specified AI training uses; private repositories have separate access provisions. AI-feature input and output settings have a narrower scope than the general content provisions (GitHub, 2026).
 
 Do not assume that an AI-feature opt-out prevents every permitted use of public repository content, or that a repository policy can override a binding platform agreement. Do not publish material on the assumption that it cannot be collected, indexed, copied or processed by third parties. Review account settings and current contractual terms periodically and before significant changes to publication scope.
 
@@ -93,7 +93,7 @@ Do not assume that an AI-feature opt-out prevents every permitted use of public 
 
 Use only personal information necessary for a defined, lawful purpose. Public availability of an identifier does not eliminate data-protection obligations. Where applicable, establish a lawful basis, appropriate privacy information, access safeguards, retention limits, rights-handling procedures and assessment of international transfers under the GDPR (Regulation (EU) 2016/679, arts. 5, 6, 12–14, 32, 44–49, 89).
 
-Do not request private contact details or security-sensitive information in public Discussions. Establish a confidential reporting route and a responsible human contact before launch. Maintain scientific provenance subject to lawful removal, correction, privacy and security obligations; do not promise permanent retention of sensitive reports. A confidential reporting channel and privacy arrangements still require implementation and review.
+Do not request private contact details or security-sensitive information in public Discussions. A confidential reporting route and a responsible human contact were identified as pre-launch requirements. GitHub private vulnerability reporting has now been enabled for vulnerabilities affecting initiative artifacts; external submission functionality and notification delivery remain to be verified. This is not a general confidential community, privacy or intellectual property reporting channel. The Founder is the designated professional contact via LinkedIn for initial non-confidential enquiries only; do not transmit sensitive details there. A separate verified confidential reporting route and appropriate privacy arrangements still require implementation and review. See [CONTACT.md](CONTACT.md) and [SECURITY.md](SECURITY.md). Maintain scientific provenance subject to lawful removal, correction, privacy and security obligations; do not promise permanent retention of sensitive reports.
 
 Before disclosing potentially patentable inventions, commercially sensitive research or controlled cryptographic technology, obtain specialist advice where necessary. Check applicable export-control and sanctions rules when relevant to the specific material and activity. This policy does not determine that a particular algorithm, publication or transfer is regulated or exempt.
 
@@ -110,9 +110,9 @@ Before publishing a new artifact, the responsible human maintainer should comple
 
 Maintain private clearance evidence outside the public repository if it contains confidential or personal information. Public-facing notices should identify the applicable rights without exposing that evidence. Where rights are uncertain, defer publication of the affected material rather than speculating about permissions.
 
-## 9. Public-launch requirements
+## 9. Public-release safeguards and post-launch clearance
 
-The Founder, with appropriate qualified advice, should approve the publication scope and legal arrangements before changing visibility. Verify the following:
+The repository became public on 5 December 2026. Version 1.2 identified the following requirements before changing visibility. The public release does not establish that they were fulfilled. The Founder, with appropriate qualified advice, should resolve outstanding matters promptly, document actual clearance decisions and verify the following before further publication or expansion of activities:
 
 - Complete Git history, discussions, attachments, files, release assets and any workflow logs contain only material cleared for public access.
 - Applicable platform agreements and AI-related settings are understood.
@@ -126,7 +126,7 @@ The [founding README](README.md) and [Research and Publication Policy](RESEARCH-
 
 ## 10. Decision status
 
-The Founder approved the Selective Openness licensing posture on 4 December 2026, as recorded in LICENSING.md version 1.1. This revision reconciles the Intellectual Property Policy with that decision; it does not imply approval of the remaining policy provisions or qualified legal clearance. It does not authorise public launch, transfer rights, establish a new licence or approve a contribution contract. Artifact-specific rights clearance, confidential reporting and privacy arrangements, qualified legal review and a separate formal public-release decision remain outstanding. Record subsequent decisions through dated, approved revisions of the applicable policy or an appropriate clearance record. Review legal and platform changes before major releases.
+The Founder approved the Selective Openness licensing posture on 4 December 2026, as recorded in LICENSING.md version 1.1. The repository became public on 5 December 2026. This revision reconciles the Intellectual Property Policy with those events; it does not establish approval of the remaining policy provisions, qualified legal clearance or a completed artifact-specific rights review. It does not transfer rights, establish a new licence or approve a contribution contract. Artifact-specific rights clearance, confidential community reporting and privacy arrangements, qualified legal review and documentation of outstanding release decisions remain to be resolved. If a rights or confidentiality concern is identified in material already public, assess it promptly and take appropriate corrective or protective action; restricting future access does not guarantee removal of copies already retained by others. Record subsequent decisions through dated, approved revisions of the applicable policy or an appropriate clearance record. Review legal and platform changes before major releases.
 
 ## References (APA 7)
 
@@ -145,5 +145,6 @@ GitHub. (n.d.-a). *Removing sensitive data from a repository*. GitHub Docs. Retr
 GitHub. (n.d.-b). *Setting repository visibility*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
 
 Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation), 2016 O.J. (L 119) 1. https://eur-lex.europa.eu/eli/reg/2016/679/oj
+
 
 
