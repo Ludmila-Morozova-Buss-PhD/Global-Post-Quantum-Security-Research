@@ -5,9 +5,9 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founding policy proposal: 4 December 2026  
-Version: 1.2, revised founding proposal for Founder approval  
-Revision date: 4 December 2026 — aligned with the approved Selective Openness licensing direction and designated professional contact  
-Status: Selective Openness approved on 4 December 2026; this revision does not constitute qualified legal clearance, approval of external file submissions or authorisation for public release.  
+Version: 1.3, post-launch revision for Founder approval  
+Revision date: 5 December 2026 — public-release status, participation boundaries and reporting arrangements reconciled  
+Status: Selective Openness approved on 4 December 2026; the repository became public on 5 December 2026. This revision records the public release without certifying fulfilment of pre-launch safeguards, qualified legal clearance or approval of external file submissions.  
 Scope: scientific contributions, industry participation, sponsorship proposals, Chronicles, Discussions, Issues and changes to repository files.
 
 ## 1. Welcome
@@ -46,13 +46,14 @@ Nothing in this notice excludes duties or liability that cannot lawfully be excl
 | Suggest a new Chronicle or educational resource | Scientific Dialogue or Ideas |
 | Share a vendor technical contribution, migration case study or reproducibility resource | Scientific Dialogue or Ideas; disclose relevant affiliations and interests |
 | Express interest in sponsorship or an institutional partnership | [Founder on LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) or Ideas, with a non-confidential statement of interest; detailed terms through a mutually agreed appropriate channel |
-| Report a specific non-sensitive error, broken link or reproducible defect in our artifacts | Issues, after public launch and confirmation of submission terms |
-| Propose a concrete revision to an existing repository file | Pull request, after applicable contribution terms are established |
-| Report a sensitive vulnerability, harassment or confidential information | Non-public reporting route, once established; never post sensitive details publicly |
+| Report a specific non-sensitive error, broken link or reproducible defect in our artifacts | [Issues](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/issues), subject to access permissions and applicable submission terms; use Scientific Dialogue for non-sensitive feedback if Issues are unavailable |
+| Propose a concrete revision to an existing repository file | Discuss non-sensitive proposals in Scientific Dialogue; external pull requests are not solicited until applicable contribution terms are approved |
+| Report an undisclosed vulnerability affecting initiative artifacts | [Private vulnerability reporting](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories), enabled; follow [SECURITY.md](SECURITY.md) for instructions and verification limitations |
+| Report harassment, privacy or other sensitive community or rights concerns | GitHub reporting mechanisms where appropriate; request a suitable verified non-public project route without disclosing sensitive details, as described in [CONTACT.md](CONTACT.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 
-Chronicles use the Announcement format: authorised maintainers initiate threads, while readers with access may comment and reply. Scientific Dialogue uses the open-ended format and permits community members with access to initiate threads (GitHub, n.d.-a). Public participation begins after the repository becomes public and remains subject to platform and community rules. The lock associated with an Announcement category is not a prohibition on reader comments.
+Chronicles use the Announcement format: authorised maintainers initiate threads, while readers with access may comment and reply. Scientific Dialogue uses the open-ended format and permits community members with access to initiate threads (GitHub, n.d.-a). Non-confidential scientific dialogue is welcomed following the public release on 5 December 2026 and remains subject to platform and community rules. Public readability has been observed; authenticated external participation permissions still require verification. The lock associated with an Announcement category is not a prohibition on reader comments.
 
-The repository is currently in preparation. The Founder approved Selective Openness on 4 December 2026: rights reserved by default, with publication-specific licensing. This decision does not itself establish the permissions needed to accept external file contributions. Do not solicit such submissions until the applicable contribution terms are clear and approved. Ordinary discussion and formal incorporation of another person's work are separate activities. See [LICENSING.md](LICENSING.md).
+The repository is public as of 5 December 2026. The Founder approved Selective Openness on 4 December 2026: rights reserved by default, with publication-specific licensing. This decision does not itself establish the permissions needed to accept external file contributions. Pull request creation was restricted to collaborators during launch preparation; this setting should be rechecked following the visibility change. Do not solicit external file submissions until the applicable contribution terms are clear and approved. Ordinary discussion and formal incorporation of another person's work are separate activities. See [LICENSING.md](LICENSING.md).
 
 ## 3. Begin with the existing knowledge
 
@@ -146,7 +147,7 @@ Sponsorship proposals are welcome from individuals and organisations regardless 
 
 ### Expressing interest
 
-After public launch, prospective sponsors and partners may contact the [Founder on LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) for initial non-confidential professional enquiries or post a brief, non-confidential expression of interest in the Ideas discussion category, identifying the proposed area of support. See [CONTACT.md](CONTACT.md). LinkedIn is not a designated confidential reporting service. Do not transmit personal financial information, unpublished contractual terms or sensitive technical details through public discussions or unsolicited messages. Detailed proposals should be considered through a mutually agreed appropriate non-public communication channel.
+Following the public release on 5 December 2026, prospective sponsors and partners may contact the [Founder on LinkedIn](https://www.linkedin.com/in/ludmilamorozova/) for initial non-confidential professional enquiries or post a brief, non-confidential expression of interest in the Ideas discussion category, identifying the proposed area of support. See [CONTACT.md](CONTACT.md). LinkedIn is not a designated confidential reporting service. Do not transmit personal financial information, unpublished contractual terms or sensitive technical details through public discussions or unsolicited messages. Detailed proposals should be considered through a mutually agreed appropriate non-public communication channel.
 
 Each sponsorship or partnership requires separate human approval, rights and conflict-of-interest review, and appropriate written terms addressing the parties, scope, financial or in-kind support, recognition, independence, confidentiality, intellectual property and any applicable legal, tax or accounting obligations. The initiative reserves the ability to decline support incompatible with its mission.
 
@@ -206,7 +207,7 @@ AI assistance may support scientific inquiry, but the human contributor is respo
 - [ ] Any proposed file changes follow the naming convention and applicable submission terms.
 - [ ] For protected material proposed for incorporation into an artifact, I have identified the applicable rights holder, licence or permission, restrictions and third-party content.
 
-This checklist is a practical aid, not a contract or a guarantee of response, review or acceptance. The Selective Openness licensing direction is approved. Qualified legal review, artifact-specific clearance, external submission terms, confidential reporting arrangements and formal public-release approval remain outstanding as applicable. The designated LinkedIn contact route must be verified; payment and contractual arrangements must be established before accepting funds. Do not use a public comment as a substitute for a confidential report. The Founder and responsible human maintainers retain publication responsibility; scientific conclusions remain open to evidence-based challenge.
+This checklist is a practical aid, not a contract or a guarantee of response, review or acceptance. The Selective Openness licensing direction is approved. The public release occurred on 5 December 2026; this does not retroactively establish fulfilment of the previously stated pre-launch safeguards. Qualified legal review, artifact-specific clearance, external submission terms and a separate verified confidential community reporting route remain outstanding. Private vulnerability reporting is enabled, but external reporting functionality and notification delivery have not yet been tested. The designated LinkedIn contact route must be verified. Payment facilities are not activated and are not required for public scientific dialogue; appropriate payment and contractual arrangements must be established before soliciting or accepting funds. Do not use a public comment as a substitute for a confidential report. The Founder and responsible human maintainers retain publication responsibility; scientific conclusions remain open to evidence-based challenge.
 
 ## References (APA 7)
 
@@ -219,5 +220,6 @@ GitHub. (n.d.-b). *Removing sensitive data from a repository*. GitHub Docs. Retr
 GitHub. (n.d.-c). *Setting guidelines for repository contributors*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors
 
 GitHub. (2026, April 27). *GitHub Terms of Service*. GitHub Docs. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
 
 
