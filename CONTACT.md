@@ -5,13 +5,14 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 Founding contact arrangements: 4 December 2026  
-Version: 1.0, prepared for Founder approval  
+Version: 1.1, post-launch revision for Founder approval  
+Revision date: 5 December 2026 — public-release status and reporting arrangements reconciled  
 Scope: professional enquiries, scientific dialogue, partnerships, sponsorship and appropriate reporting channels.
 
 ## 1. Professional contact
 
 **Dr. Ludmila Morozova-Buss**  
-Independent Postdoctoral Researcher  
+Mathematician · Independent Postdoctoral Researcher  
 Founder, Global Post-Quantum Security Research
 
 [Contact the Founder on LinkedIn](https://www.linkedin.com/in/ludmilamorozova/)
@@ -31,10 +32,10 @@ No dedicated professional email address is designated at this stage. LinkedIn me
 | General community questions and proposals | [GitHub Discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) |
 | Specific non-sensitive errors in repository artifacts | [Issues](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/issues), subject to applicable submission terms |
 | Technology vendor enquiries, institutional collaboration and sponsorship | [LinkedIn](https://www.linkedin.com/in/ludmilamorozova/), or a non-confidential expression of interest in Discussions |
-| Undisclosed security vulnerabilities affecting initiative artifacts | Private vulnerability reporting, once enabled and verified; see [SECURITY.md](SECURITY.md) |
+| Undisclosed security vulnerabilities affecting initiative artifacts | [Private vulnerability reporting](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories), enabled; see [SECURITY.md](SECURITY.md) for reporting instructions and verification limitations |
 | Sensitive community, privacy or intellectual property concerns | Request an appropriate non-public route without disclosing sensitive details; see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) and [SECURITY.md](SECURITY.md) |
 
-Community participation through GitHub is intended for the public launch and remains subject to access permissions, applicable platform terms and our [Contributor Guidelines](CONTRIBUTING.md). The repository is temporarily private during preparation.
+The repository became public on 5 December 2026. Non-confidential scientific dialogue is welcomed through GitHub, subject to access permissions, applicable platform terms and our [Contributor Guidelines](CONTRIBUTING.md). External file submissions are not solicited pending approval of applicable contribution terms. Pull request creation was restricted to collaborators during launch preparation; this restriction should be rechecked following the visibility change.
 
 ## 3. International partnerships and sponsorship
 
@@ -64,18 +65,19 @@ Not every message, comment, discussion, question, hypothesis, sponsorship enquir
 
 ## 6. Security and sensitive reporting
 
-For suspected vulnerabilities in initiative artifacts, follow [SECURITY.md](SECURITY.md). GitHub allows private reports on public repositories where that feature is enabled (GitHub, n.d.-a). Use the [Security advisories page](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories) only once the private reporting option is available and verified. Do not publish undisclosed vulnerabilities or submit their details through LinkedIn. For third-party vulnerabilities, use the affected party's appropriate disclosure route.
+For suspected vulnerabilities in initiative artifacts, follow [SECURITY.md](SECURITY.md). GitHub allows private reports on public repositories where that feature is enabled (GitHub, n.d.-a). Private vulnerability reporting was enabled on 5 December 2026, as observed in the repository owner’s settings. External submission functionality and notification delivery have not yet been tested. Open the [Security advisories page](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/security/advisories) and select **Report a vulnerability**, if displayed. If the option is absent, follow the fallback arrangements in [SECURITY.md](SECURITY.md) without disclosing sensitive details through public or unverified channels. Do not publish undisclosed vulnerabilities or submit their details through LinkedIn. For third-party vulnerabilities, use the affected party's appropriate disclosure route.
 
-For suspected harassment, abuse or other platform violations, use the available GitHub reporting mechanisms as appropriate (GitHub, n.d.-b). An initial non-sensitive LinkedIn enquiry may request a suitable project contact for a sensitive community or rights concern; it must not include the confidential report itself. A separate verified confidential reporting route remains a launch requirement. No confidentiality guarantee, response deadline or emergency service is established here.
+For suspected harassment, abuse or other platform violations, use the available GitHub reporting mechanisms as appropriate (GitHub, n.d.-b). An initial non-sensitive LinkedIn enquiry may request a suitable project contact for a sensitive community or rights concern; it must not include the confidential report itself. The previously stated pre-launch requirement for a separate verified confidential community reporting route was not fulfilled at public release and remains outstanding. Private vulnerability reporting is not a general confidential complaints channel. Do not send sensitive community, privacy or rights concerns until a suitable route has been verified. No confidentiality guarantee, response deadline or emergency service is established here.
 
 ## 7. Implementation and review
 
-The LinkedIn profile was supplied directly by the Founder for initial professional enquiries. Messaging accessibility and the handling arrangements should be checked before launch. The dedicated confidential reporting route, private vulnerability reporting, payment arrangements, licensing approvals and applicable legal review remain outstanding. This document does not authorise public launch or external file submissions.
+The LinkedIn profile was supplied directly by the Founder for initial professional enquiries. Messaging accessibility and handling arrangements still require verification. The repository became public on 5 December 2026, and private vulnerability reporting is enabled. External reporting functionality, notification delivery, the separate confidential community reporting route, artifact-specific rights clearance and applicable legal review remain outstanding. Selective Openness, with rights reserved by default and publication-specific licensing, was approved on 4 December 2026; see [LICENSING.md](LICENSING.md). Payment arrangements are not activated and are not required for public scientific dialogue; they must be established before soliciting or accepting funds. This revision records the public release without retroactively certifying that pre-launch requirements were fulfilled. It does not authorise external file submissions or additional reuse permissions.
 
-Before launch, reconcile the README and existing policies with these contact arrangements, verify the category links and reporting options, and review the public-facing content and Git history for disclosure risks. Changes to contact routes should be documented transparently with the applicable date.
+Following public release, reconcile the existing policies with these contact arrangements, verify category links and reporting options, and continue reviewing public-facing content and Git history for disclosure risks. Confirm report-handling responsibilities and notification arrangements without submitting fabricated vulnerability claims. Changes to contact routes should be documented transparently with the applicable date.
 
 ## References (APA 7)
 
 GitHub. (n.d.-a). *Privately reporting a security vulnerability*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately
 
 GitHub. (n.d.-b). *Reporting abuse or spam*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam
+
