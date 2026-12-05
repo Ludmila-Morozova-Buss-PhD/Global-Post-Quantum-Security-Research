@@ -5,7 +5,9 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Founding policy proposal:** 4 December 2026  
-**Version:** 1.0 (proposed for Founder approval)  
+**Version:** 1.1 (post-launch revision for Founder approval)  
+**Revision date:** 5 December 2026 — public participation and reporting arrangements reconciled  
+**Status:** The repository became public on 5 December 2026. This revision records the public release without certifying fulfilment of the previously stated pre-launch safeguards or qualified legal clearance.  
 **Scope:** Repository files, Chronicles, Discussions, Issues, pull requests and project-related interactions on GitHub.
 
 ## 1. Our commitment
@@ -23,10 +25,10 @@ Our objective is to protect both freedom of scientific inquiry and the condition
 | [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) | Maintainers publish reviewed scientific texts. Readers may comment, reply, offer corrections and challenge conclusions. |
 | [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) | Community members may initiate research discussions, propose questions and share relevant evidence. |
 | [All Discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) | Questions, ideas, announcements and other community conversations in the appropriate category. |
-| Issues | Specific, actionable corrections or technical and research tasks. |
-| Pull requests | Proposed changes to repository files, subject to scientific review and applicable contribution terms. |
+| Issues | Specific, actionable non-sensitive corrections or technical and research tasks, subject to the [Contributor Guidelines](CONTRIBUTING.md) and current repository permissions. |
+| Pull requests | External file submissions are not solicited pending approval of applicable contribution terms. Pull request creation was restricted to collaborators during launch preparation; this restriction requires post-launch verification. |
 
-Public participation is intended after the repository becomes public, subject to GitHub account eligibility and applicable restrictions. During private preparation, participation is limited to authorized access. The Announcement format of Chronicles limits who starts a thread; it is not intended to prevent readers from commenting. Chronicle threads should normally remain open and unlocked.
+The repository became public on 5 December 2026. Non-confidential scientific dialogue is welcomed, subject to GitHub account eligibility and applicable restrictions. Public readability has been observed; authenticated external participation permissions still require verification. The Announcement format of Chronicles limits who starts a thread; it is not intended to prevent readers from commenting. Chronicle threads should normally remain open and unlocked.
 
 ## 3. Standards of participation
 
@@ -63,7 +65,7 @@ Examples include targeted harassment, threats, discrimination, impersonation, sp
 
 Potential research-integrity concerns should be examined carefully. Honest errors and contested interpretations must not be automatically classified as deliberate misconduct. Commercial or institutional affiliation alone is not misconduct; relevant conflicts and promotional activity should be handled consistently.
 
-The initiative does not authorize testing against third-party systems without permission. Do not post credentials, private keys, sensitive operational data, or undisclosed vulnerabilities in public discussions. Follow an appropriate responsible disclosure process instead. GitHub's Community Guidelines and Acceptable Use Policies also apply (GitHub, n.d.-a, n.d.-b).
+The initiative does not authorize testing against third-party systems without permission. Do not post credentials, private keys, sensitive operational data, or undisclosed vulnerabilities in public discussions. Follow an appropriate responsible disclosure process instead; see the [Security and Responsible Disclosure Policy](SECURITY.md). GitHub's Community Guidelines and Acceptable Use Policies also apply (GitHub, n.d.-a, n.d.-b).
 
 ## 6. Transparent and proportionate moderation
 
@@ -96,7 +98,7 @@ Public explanations should be sufficient to understand the decision without expo
 
 Participants may raise non-sensitive moderation or procedural questions in Scientific Dialogue or an appropriate existing thread. Include the relevant link, the decision in question and a brief reason for requesting reconsideration. Do not repeat removed sensitive content or publish another person's private information.
 
-For harassment, threats, privacy concerns or other sensitive reports, do not use a public thread to provide details. Use GitHub's available reporting mechanisms where appropriate. A dedicated confidential project contact and arrangements for handling sensitive reports must be designated and tested before public launch; no such channel is claimed to be operational by this draft.
+For harassment, threats, privacy concerns or other sensitive reports, do not use a public thread to provide details. Use GitHub's available reporting mechanisms where appropriate. The previously stated pre-launch requirement for a separate verified confidential project contact and appropriate handling arrangements was not fulfilled at public release and remains outstanding. LinkedIn is designated for initial non-confidential professional contact only; a non-sensitive enquiry may request a suitable reporting route, but must not contain confidential report details. Do not send sensitive material to an unverified recipient. Private vulnerability reporting is enabled for initiative-related vulnerabilities, not general community complaints; external reporting functionality and notification delivery remain untested. See [CONTACT.md](CONTACT.md) and [SECURITY.md](SECURITY.md).
 
 The initiative aims to acknowledge reasonable requests and explain outcomes within available capacity. It does not guarantee a response deadline, reinstatement or acceptance. A different human reviewer should be involved where feasible if the original decision-maker has a material conflict. Where no independent reviewer is available, disclose that limitation rather than presenting reconsideration as independent. Good-faith reporting and requests for reconsideration should not themselves lead to retaliation.
 
@@ -112,7 +114,7 @@ The Founder and designated human maintainers are responsible for implementing th
 
 This policy establishes community standards only. It does not grant a licence, assign copyright, create employment or establish payment obligations. Contribution and intellectual property terms require separate review. Applicable law and GitHub's governing terms continue to apply.
 
-Before launch, confirm the confidentiality reporting route, policy approval, category permissions and links, and review capacity. Record subsequent policy amendments with dates and reasons. Read the [founding README](README.md) for the initiative's mission and scientific principles.
+Following public release, designate and verify the separate confidential community reporting route, establish appropriate privacy and handling arrangements, confirm Founder approval of this policy, and verify category permissions, links and review capacity. These outstanding safeguards are not waived by public visibility. Qualified legal review and applicable contribution terms remain outstanding. Record subsequent policy amendments with dates and reasons. Read the [founding README](README.md) for the initiative's mission and scientific principles.
 
 ## References (APA 7)
 
@@ -125,3 +127,4 @@ GitHub. (n.d.-b). *GitHub Community Guidelines*. GitHub Docs. Retrieved December
 GitHub. (n.d.-c). *Managing disruptive comments*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/communities/moderating-comments-and-conversations/managing-disruptive-comments
 
 GitHub. (n.d.-d). *Moderating discussions*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/discussions/managing-discussions-for-your-community/moderating-discussions
+
