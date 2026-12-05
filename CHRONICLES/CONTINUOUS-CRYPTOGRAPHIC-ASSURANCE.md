@@ -5,13 +5,16 @@
 **Independent · Institution-neutral · Open to scientific dialogue**
 
 **Prepared:** 4 December 2026  
-**Version:** 1.3, proposed for Founder approval and public release  
-**Author for approval:** Dr. Ludmila Morozova-Buss, Independent Postdoctoral Researcher, Founder, Global Post-Quantum Security Research  
+**Version:** 1.4, post-launch status revision for Founder approval  
+**First public availability:** 5 December 2026 (Europe/Paris)  
+**Author for approval:** Dr. Ludmila Morozova-Buss, Mathematician · Independent Postdoctoral Researcher, Founder, Global Post-Quantum Security Research  
 **Evidence cutoff:** 4 December 2026 (Europe/Paris); selected public primary sources.  
 **Article type:** Scientific perspective and research hypothesis  
-**Review status:** AI-assisted draft; independent human scientific review and experimental validation not completed.  
+**Review status:** Publicly accessible scientific perspective prepared with AI assistance; independent human scientific review and experimental validation of the research hypothesis remain outstanding. Public availability does not establish formal approval or rights clearance.  
 **Discussion:** [Chronicle 01 | Scientific dialogue (Discussion #2)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2)  
 **Revision history (4 December 2026):** Version 1.2 added the dedicated discussion link. Version 1.3 adds a primary-source-checked NIST standards and transition update and clarifies source-verification limits. The research hypothesis and review status remain unchanged.
+
+**Revision note (5 December 2026):** Version 1.4 records public availability, clarifies publication and review status, and aligns the author description with CONTACT.md. The scientific arguments, hypothesis, evidence cutoff, references and source-verification limitations are unchanged. Public availability does not certify fulfilment of the original pre-release safeguards.
 
 ## 1. Origins: the NSA advisory of 2 December 2026
 
@@ -143,7 +146,7 @@ Original scientific propositions should be framed as hypotheses or provisional r
 
 Do not post highly sensitive or confidential thoughts, unpublished discoveries, proprietary research, restricted information or security-critical details. Participants must determine their authority to disclose material before posting. Public information may be retained by third parties even after deletion. The initiative does not undertake to pre-screen every submission; applicable legal obligations remain unaffected. Read the [Contributor Guidelines](../CONTRIBUTING.md), [Security Policy](../SECURITY.md) and [Licensing and Reuse Policy](../LICENSING.md).
 
-This Chronicle is a proposed scientific perspective, not security certification, peer-reviewed evidence, a claim of institutional endorsement or operational advice. Publication rights and release remain subject to approval. No additional reuse licence is granted by this draft.
+This Chronicle is a publicly accessible scientific perspective and research hypothesis, not security certification, peer-reviewed evidence, a claim of institutional endorsement or operational advice. Its public availability since 5 December 2026 does not establish formal Founder approval of this revision, artifact-specific publication rights clearance or qualified legal review. No additional reuse licence is granted by this revision. See the [Licensing and Reuse Policy](../LICENSING.md) and [Research and Publication Policy](../RESEARCH-AND-PUBLICATION-POLICY.md).
 
 ## References (APA 7)
 
@@ -196,4 +199,5 @@ OpenAI. (2026, December 2). *Joint statement on transition to post-quantum crypt
 The NSA hub and accompanying press release were accessed on 4 December 2026. The original defence-hosted PDF link was listed but could not be retrieved directly in this review; the advisory's action sections (pp. 1–4) were examined using the [American Hospital Association-hosted copy](https://www.aha.org/system/files/media/file/2026/12/national-security-agency-cybersecurity-advisory-immediate-actions-to-push-toward-post-quantum-december-2026.pdf). No byte-for-byte comparison with the official PDF was possible. The hub's listing establishes the release date of 2 December, whereas the advisory itself identifies December 2026 and version 1.0. The November vendor documents are cited through the hub listing only. The final IR 8547 publication announcement, official report introduction and transition tables (pp. 1–2, 15–17) were checked for this revision; this is not a full technical audit. The NIST standardization project and the IR 8610 abstract and publication record were checked for the status of candidate algorithms. The FIPS 203 and FIPS 204 publication pages and dated planning notes were checked: https://csrc.nist.gov/pubs/fips/203/final and https://csrc.nist.gov/pubs/fips/204/final. Their errata spreadsheets were not independently evaluated. The official NSA advisory PDF was retried and remained inaccessible through the retrieval service; no original-file authentication is claimed. The public mathematical papers and Lean proofs have not been independently executed or verified here. The two industry statement versions were compared as accessible at the cutoff; their differing lists should not be silently harmonised. The references to NCCoE and SACM identify relevant existing programmes and standards, not an exhaustive technical comparison.
 
 For subsequent Chronicles, record the evidence cutoff, publication and revision dates, source identity, document status and direct source links. Prefer original research, standards and official statements; distinguish reported results from reproduced results and future targets from completed work. Use complete APA 7 references and matching in-text citations. Revisit affected claims when sources change, preserve prior versions and document substantive corrections. The selection above is a dated, relevant international evidence baseline, not a claim of exhaustive global coverage.
+
 
