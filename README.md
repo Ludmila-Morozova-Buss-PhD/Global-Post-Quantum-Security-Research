@@ -4,7 +4,8 @@
 
 Founded on 4 December 2026 by Dr. Ludmila Morozova-Buss, Mathematician and Independent Postdoctoral Researcher.  
 Public launch: 5 December 2026 (France).  
-Founding charter, version 1.6 | Updated 5 December 2026 | Public founding release; Selective Openness approved as the licensing direction. Remaining policy and artifact-specific approvals and qualified legal review are not claimed complete.
+**[Version 1.0.0 — Founding Public Release](VERSION-DECLARATION.md)**  
+Founding charter updated 5 December 2026. Selective Openness is approved as the licensing direction. Remaining policy and artifact-specific approvals and qualified legal review are not claimed complete.
 
 **Open to international collaboration, industry participation, partnerships and sponsorship.**
 
@@ -20,12 +21,18 @@ We invite people to participate in the discovery of knowledge that may not yet e
 
 [Chronicles](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/chronicles) · [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) · [All discussions](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions) · [Founding announcement](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)
 
+## Founding release declaration
+
+[VERSION-DECLARATION.md](VERSION-DECLARATION.md) is the authoritative declaration of the initiative's public release. It establishes its scope, scientific and intellectual boundaries, version governance and Founder authority.
+
+This founding release is not a production software release, security certification, claim of independent scientific validation, legal clearance, additional licensing grant or disclosure of proprietary methodology. The outstanding safeguards and limitations documented below remain applicable.
+
 ## Start here
 
 | Explore | Access |
 | --- | --- |
 | First scientific Chronicle | [When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md) |
-| First executable research demonstrator | [Continuous Cryptographic Evidence Assurance v0.1.0](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md) |
+| First executable research demonstrator | [Continuous Cryptographic Evidence Assurance](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md) |
 | Examine the research methods and results | [Research protocol](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESEARCH-PROTOCOL.md) · [Experimental results](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/RESULTS.json) |
 | Comment on Chronicle 01 | [Scientific Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) |
 | Propose a scientific hypothesis | [Scientific Dialogue](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/categories/scientific-dialogue) |
@@ -115,17 +122,17 @@ Scientific Dialogue uses the open-ended format, enabling community members with 
 
 Our publication practice is to preserve each approved Chronicle as a versioned Markdown document in the repository and link it to its corresponding discussion in both directions. Material corrections will be recorded with dates, reasons and relevant evidence. A Chronicle is not automatically peer-reviewed simply because it has been published here.
 
-### Chronicle 01 | 4 December 2026
+### Chronicle 01 | Prepared 4 December 2026 · Publicly released 5 December 2026
 
 **[When Cryptographic Knowledge Changes: The Challenge of Continuous Assurance](CHRONICLES/CONTINUOUS-CRYPTOGRAPHIC-ASSURANCE.md)**
 
-Our founding scientific perspective asks how verification evidence can remain applicable when cryptographic standards, specifications, tools and implementations change. Version 1.3 retains the dedicated [Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) and adds an updated NIST standards and transition baseline, including dated correction notices and source-verification limits. Its hypothesis and proposed evaluation criteria are open to examination, not established findings. Independent human scientific review and experimental validation remain outstanding.
+Our founding scientific perspective asks how verification evidence can remain applicable when cryptographic standards, specifications, tools and implementations change. The public release of 5 December 2026 preserves the scientific content and evidence cutoff of 4 December 2026. The Chronicle retains the dedicated [Discussion #2](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/2) and includes an updated NIST standards and transition baseline, including dated correction notices and source-verification limits. Its hypothesis and proposed evaluation criteria are open to examination, not established findings. Independent human scientific review and experimental validation remain outstanding.
 
 Every future Chronicle should record the publication and revision dates, evidence cutoff, source provenance and verification limitations. Cite current relevant primary sources and international developments, distinguish reported findings from reproduced results, identify corrections transparently and use complete APA 7 references with corresponding in-text citations.
 
 ## First executable research demonstrator
 
-**[Continuous Cryptographic Evidence Assurance — v0.1.0](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md)** | Prepared 4 December 2026 | Publicly visible experimental candidate since 5 December 2026; artifact-specific rights and formal approval remain outstanding.
+**[Continuous Cryptographic Evidence Assurance](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md)** | Prepared 4 December 2026 | Publicly visible experimental candidate since 5 December 2026; artifact-specific rights and formal approval remain outstanding.
 
 Our first demonstrator translates Chronicle 01's H1 into a bounded, executable educational experiment: when a recorded change occurs, which existing evidence requires reassessment? It uses fictional claims, evidence and dependencies, not actual cryptographic implementations or sensitive enterprise data. It preserves historical evidence and distinguishes REVIEW, HOLD and NO TRIGGER; none of these outputs certifies security (Global Post-Quantum Security Research, 2026).
 
@@ -262,6 +269,7 @@ Research publications and educational examples do not constitute security certif
 | Document | Purpose |
 | --- | --- |
 | [README.md](README.md) | Founding charter, scientific mission and navigation |
+| [VERSION-DECLARATION.md](VERSION-DECLARATION.md) | Authoritative public release declaration |
 | [CITATION.cff](CITATION.cff) | Academic citation metadata and preferred Chronicle citation |
 | [RESEARCH-AND-PUBLICATION-POLICY.md](RESEARCH-AND-PUBLICATION-POLICY.md) | Research integrity, evidence, publication and corrections |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community participation and transparent moderation |
@@ -281,25 +289,26 @@ Use descriptive filenames with hyphens between words, uppercase names for princi
 
 - The independent repository, founding announcement ([Discussion #1](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/1)), Chronicles and Scientific Dialogue categories are established.
 - Eight foundational documents are in place, including the founding charter. Selective Openness was approved on 4 December 2026; other policy approvals and legal clearance retain their individually stated status.
-- Chronicle 01, version 1.3, and its dedicated Discussion #2 are established. The README-to-Discussion #2 navigation was confirmed in the maintainer view; reciprocal navigation and public access remain to be verified.
+- At the 4 December checkpoint, Chronicle 01 and its dedicated Discussion #2 were established. The README-to-Discussion #2 navigation was confirmed in the maintainer view; reciprocal navigation and public access remain to be verified.
 - The [scientific freedom, intellectual integrity and individual responsibility announcement (Discussion #3)](https://github.com/Ludmila-Morozova-Buss-PhD/Global-Post-Quantum-Security-Research/discussions/3) has been established and pinned alongside Discussion #1, as shown in the 4 December maintainer view.
 - The initiative is open in principle to international collaboration, technology vendor participation and sponsorship. Initial contact arrangements are documented.
 - Academic citation metadata (`CITATION.cff`) has been committed; the Founder confirmed GitHub citation functionality in the private repository. Public accessibility and version-specific citation verification remain part of the release checks.
 
-- Continuous Cryptographic Evidence Assurance v0.1.0 is committed as a nine-file experimental baseline. Its synthetic results, failure cases and execution record are preserved. External reproduction rights and independent scientific examination are outstanding.
+- Continuous Cryptographic Evidence Assurance is committed as a nine-file experimental baseline. Its synthetic results, failure cases and execution record are preserved. External reproduction rights and independent scientific examination are outstanding.
 
 ### Public founding release: 5 December 2026
 
 - The Founder changed the repository visibility to public. Public access to the repository and founding Discussions was confirmed. This is a founding scientific release, not a declaration that all pre-launch safeguards were satisfied.
 - The Founder enabled private vulnerability reporting, Secret Protection and push protection. The dependency graph, Dependabot alerts and malware alerts are enabled. These configuration observations do not constitute a comprehensive security audit; external report submission, notification delivery and post-release protection settings still require verification.
 - Scientific Dialogue welcomes non-confidential questions, evidence and constructive criticism subject to applicable rules and permissions. External file contributions are not solicited; sponsorship and payment mechanisms are not activated.
+- The 5 December post-launch consolidation updated the eight foundational documents, Chronicle 01 and its corresponding citation metadata (`CITATION.cff`). A comparison of the supplied repository snapshots confirmed that all nine demonstrator files remain byte-for-byte unchanged and that all eight recorded SHA-256 checksums match. This snapshot verification does not establish independent scientific validation, legal clearance or live security verification.
 
 ### Outstanding safeguards and post-launch consolidation
 
 - Confirm remaining policy and publication approvals and artifact-specific rights arrangements; obtain qualified legal review. The founding licensing direction is already approved. Review and restrict or withdraw affected material if clearance cannot be established.
 - Continue disclosure and consistency checks, including Discussions, attachments and applicable repository history; verify navigation and authenticated community permissions.
 - Confirm LinkedIn messaging accessibility and establish the separate verified confidential reporting route for sensitive community and privacy concerns. Until then, do not solicit sensitive community reports; use GitHub platform reporting mechanisms where appropriate or request an appropriate route without disclosing sensitive details. LinkedIn is not a confidential reporting service.
-- Verify private vulnerability reporting access and notification arrangements without submitting fabricated reports. Reconcile the remaining documents with the public-release status and record actual approvals and unresolved safeguards.
+- Verify private vulnerability reporting access and notification arrangements without submitting fabricated reports. Maintain consistency of the revised documents with the public-release status and record actual approvals and unresolved safeguards.
 - The original pre-launch requirements were not all confirmed before publication. Their outstanding status is retained here; public visibility is not a waiver of these requirements. No confidential research archive or proprietary methodology is to be imported.
 
 ### Emergent strategy for scientific development
@@ -311,7 +320,7 @@ The following are initial development directions, not a fixed sequence, a promis
 | Scientific development direction | Intended contribution |
 | --- | --- |
 | Public scientific evidence-record template | Enable clear recording of claims, evidence, provenance, scope, assumptions and limitations. |
-| Reproducible educational demonstrator | Initial v0.1.0 candidate preserved; pursue independent scrutiny, reproduction and comparative investigation after appropriate clearance. |
+| Reproducible educational demonstrator | Initial experimental candidate preserved; pursue independent scrutiny, reproduction and comparative investigation after appropriate clearance. |
 | Living scientific literature and standards register | Track authoritative sources, revisions, corrections and changing scientific context. |
 | Existing scientific methods and comparative research | Examine prior work and credible alternatives before making any claim of novelty or added value. |
 | Negative results and failed replication register | Document unsuccessful tests, counterevidence and replication limitations without concealing inconvenient findings. |
@@ -329,7 +338,7 @@ The first Chronicle and executable demonstrator are starting points, not claims 
 
 GitHub. (n.d.). *Managing categories for discussions*. GitHub Docs. Retrieved December 4, 2026, from https://docs.github.com/en/discussions/managing-discussions-for-your-community/managing-categories-for-discussions
 
-Global Post-Quantum Security Research. (2026, December 4). *Continuous cryptographic evidence assurance* (Version 0.1.0) [AI-assisted research software and experimental record; prepared December 4, 2026, publicly visible December 5, 2026]. [Demonstrator](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md).
+Global Post-Quantum Security Research. (2026, December 4). *Continuous cryptographic evidence assurance* [AI-assisted research software and experimental record; prepared December 4, 2026, publicly visible December 5, 2026]. [Demonstrator](DEMONSTRATORS/CONTINUOUS-EVIDENCE-ASSURANCE/README.md).
 
 Mintzberg, H., & Waters, J. A. (1985). Of strategies, deliberate and emergent. *Strategic Management Journal, 6*(3), 257–272. https://doi.org/10.1002/smj.4250060306
 
@@ -356,6 +365,7 @@ Welcome to the dialogue.
 **Dr. Ludmila Morozova-Buss**  
 Independent Postdoctoral Researcher  
 Founder, Global Post-Quantum Security Research
+
 
 
 
